@@ -1,70 +1,73 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><title>MercadoLibre, Inc. · Modelo JMR V2</title>
 <style>
+/* Diseño oficial JMR V2 · referencia inmutable MELI R10 (40 p). Liberation Serif + Liberation Sans. No modificar por empresa. */
 :root{--blue:#5b8baa;--navy:#1c344a;--ink:#1e2830;--pale:#a8c3d3;--sand:#c5a383;--muted:#7b868f;--wash:#f1f5f7}
-@page{size:A4;margin:16mm 15mm 16mm;@bottom-left{content:"Modelo JMR V2 · MELI · R1 · aprobada por el propietario · sin auditoría independiente";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:counter(page);font:7pt "Liberation Sans",Arial,sans-serif;color:#555}}
+@page{size:A4;margin:16mm 15mm 16mm;@bottom-left{content:"Modelo JMR V2 · MercadoLibre, Inc. · Aprobada por el propietario";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:none}}
 @page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box}
-body{margin:0;background:white;color:var(--ink);font:10pt/1.43 "Liberation Serif",Georgia,serif}
-p{margin:0 0 7.5pt;orphans:3;widows:3}
+body{margin:0;background:white;color:var(--ink);font:9.7pt/1.42 "Liberation Serif",Georgia,serif}
+p{margin:0 0 7pt;orphans:3;widows:3}
 h1,h2,h3,h4{break-after:avoid}
 .cover{page:cover;break-after:page;height:297mm;min-height:297mm;background:var(--blue);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:29mm 22mm 21mm}
 .cover .brand{font:700 10pt/1.45 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
 .cover .brand small{display:block;font:400 8pt/1.4 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
-.cover .middle h1{font:normal 40pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
+.cover .middle h1{font:normal 39pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
 .cover .middle p{font:italic 17pt/1.37 "Liberation Serif",Georgia,serif;max-width:141mm;margin:0;color:white}
 .cover .bottom{border-top:.6pt solid #b9d3e1;padding-top:12pt;display:flex;justify-content:space-between;font:7.2pt "Liberation Sans",Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:white}
 .page,.chapter{break-before:page}
-.profile{counter-reset:page 1}
-.kicker,.label{font:7.8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
-.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:6pt 0 12pt}
+.kicker,.label{font:8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
+.profile>.kicker{margin-bottom:3pt}
+.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:6pt 0 18pt}
 .profile-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:10mm}
-.profile .thesis{font:italic 11.8pt/1.42 "Liberation Serif",Georgia,serif;margin:8pt 0 12pt}
-.profile p{line-height:1.43}
-.profile .right>div{border-top:.6pt solid #d4e0e6;padding:5.5pt 0}
+.profile .thesis{font:italic 12.6pt/1.42 "Liberation Serif",Georgia,serif;margin:8pt 0 14pt}
+.profile p{font-size:10pt;line-height:1.43}
+.profile .right>div{border-top:.6pt solid #d4e0e6;padding:6.5pt 0}
 .profile .right>div:first-child{border-top:2pt solid var(--ink)}
-.profile .right .label{font-size:7pt}
+.profile .right .label{font-size:7.2pt}
 .profile .right strong{display:block;font:normal 12pt "Liberation Serif",Georgia,serif;margin-top:4pt;color:var(--ink)}
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;border-top:.8pt solid var(--ink);padding:10pt 4pt;margin:12pt 0 10pt}
 .metrics small{display:block;color:var(--muted);font:6.5pt "Liberation Sans",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:5pt}
 .metrics strong{font:normal 11pt "Liberation Serif",Georgia,serif}
-.stock{border-top:.5pt solid #d4dee3;padding-top:9pt;margin:0;break-inside:avoid}
+.stock{border-top:.5pt solid #d4dee3;padding-top:9pt;margin:0 30pt;break-inside:avoid}
 .stock img{max-width:100%;height:auto;max-height:49mm;display:block;margin:4pt auto 3pt}
 .stock figcaption,figure figcaption,.source{font:7pt/1.32 "Liberation Sans",Arial,sans-serif;color:#697984;text-align:center;margin-top:4pt}
-.legal h1,.toc-page h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:10pt;margin:0 0 16pt}
-.legal p{font:9.2pt/1.48 "Liberation Serif",Georgia,serif;color:#4a5560;margin:0 0 10pt}
-.legal h3{color:var(--blue);font:7.8pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
+.legal h1,.toc-page h1{font:normal 26pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:0 0 4pt}
+.legal h1+p{margin-top:2pt}
+.legal p{font:10pt/1.45 "Liberation Serif",Georgia,serif;color:var(--ink);margin:0 0 10pt}
+.legal h3{color:var(--blue);font:9pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
 .toc{padding:0;margin:4pt 0 0;list-style:none}
-.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:9pt 0;font:13pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
-.toc .num{color:var(--blue);font:10pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
+.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:9pt 0;font:10.5pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
+.toc .num{color:var(--blue);font:8pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
 .toc a{color:inherit;text-decoration:none}
-.chapter>.kicker{margin-bottom:6pt}
-.chapter>h1{font:normal 26pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:9pt;margin:0 0 14pt}
+.chapter>.kicker{margin-bottom:9pt}
+.chapter>h1{font:normal 25pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:10pt;margin:0 0 14pt}
 .chapter h2{font:italic bold 12pt "Liberation Serif",Georgia,serif;margin:14pt 0 6pt}
 .chapter h3,.chapter h4{font:italic bold 10.5pt "Liberation Serif",Georgia,serif;margin:12pt 0 5pt}
-.chapter ul,.chapter ol{padding-left:18pt;margin:7pt 0 9pt}
-.chapter li{margin:3pt 0}
-.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:9pt 11pt;margin:10pt 0 13pt;break-inside:avoid}
-.essential .label,.essential .kicker{font-size:7.2pt}
-.essential ul{font:8.2pt/1.42 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:5pt 0 0}
-.essential li{margin:2.5pt 0}
-.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-style:italic;break-inside:avoid}
-table{border-collapse:collapse;width:100%;max-width:100%;margin:8pt 0;font:7.6pt/1.3 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.chapter ul,.chapter ol{padding-left:18pt;margin:7pt 0 9pt;font-size:10pt;line-height:1.5}
+.chapter li{margin:2pt 0}
+.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:7pt 10pt 9pt;margin:0 0 13pt;break-inside:avoid}
+.essential .label,.essential .kicker{font-size:7pt}
+.essential ul{font:8pt/1.375 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:6pt 0 0}
+.essential li{margin:3pt 0}
+.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-size:10pt;font-style:italic;break-inside:avoid}
+table{border-collapse:collapse;width:100%;max-width:100%;margin:8pt 0;font:7.4pt/1.3 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
 thead{display:table-header-group}
 th{background:var(--blue);color:white;text-align:left;font-weight:bold}
-th,td{padding:3.5pt 4.5pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
+th,td{padding:3.3pt 4pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
 tbody tr:nth-child(even){background:#f8fafb}
 td.num,th.num{text-align:right}
 tr.total{background:var(--wash);font-weight:bold}
 tr{break-inside:avoid}
-figure{margin:10pt 0;break-inside:avoid}
+figure{margin:9.7pt 30pt;break-inside:avoid}
 .chapter img{display:block;max-width:100%;max-height:92mm;width:auto;height:auto;margin:auto;object-fit:contain}
 .scenarios{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;break-inside:avoid}
 .scenario{border-top:2pt solid var(--blue);padding-top:6pt}
 .scenario strong{font-size:18pt}
 a{color:var(--navy)}
 @media screen{body{max-width:900px;margin:auto;padding:20px}.cover{min-height:80vh;height:auto}}
-</style><style>.reading{padding:7pt 10pt;margin:8pt 0}table{margin:6pt 0}.chapter h3,.chapter h4{margin:9pt 0 4pt}.chapter ul,.chapter ol{margin:5pt 0 6pt}.chapter p{margin:5pt 0}.chapter img{max-height:66mm}.chapter figure{margin:5pt 0}.chapter p{margin:4pt 0}.chapter li{margin:1pt 0}.chapter td,.chapter th{padding-top:1.6pt;padding-bottom:1.6pt}.reading{padding:5pt 9pt;margin:5pt 0}.chapter>h1{margin-bottom:8pt;padding-bottom:5pt}.chapter h3{margin:7pt 0 3pt}.essential{margin-bottom:6pt}#riesgos p,#conclusiones p{margin:3pt 0}#riesgos li,#conclusiones li{margin:0.5pt 0}#riesgos td,#riesgos th,#conclusiones td,#conclusiones th{padding:1.2pt 3.5pt}#riesgos .reading,#conclusiones .reading{padding:4pt 8pt;margin:4pt 0}#riesgos h3,#conclusiones h3{margin:5pt 0 2pt}#riesgos p,#riesgos li,#riesgos td,#riesgos th{font-size:91%}#riesgos p,#riesgos li{line-height:1.28}#riesgos>h1,#conclusiones>h1{margin-bottom:6pt;padding-bottom:4pt}#riesgos table,#conclusiones table{margin:3pt 0}#direccion p,#direccion li,#direccion td,#direccion th{font-size:83%;margin-top:2pt;margin-bottom:2pt}#direccion table{margin:3pt 0}#ciclos p,#ciclos li,#ciclos td,#ciclos th,#supuestos p,#supuestos li,#supuestos td,#supuestos th{font-size:91%}#direccion .reading,#ciclos .reading,#supuestos .reading{padding:4pt 8pt;margin:4pt 0}#direccion h3,#ciclos h3,#supuestos h3{margin:5pt 0 2pt}#riesgos p,#riesgos li,#riesgos td,#riesgos th{font-size:85%}#riesgos table{margin:3pt 0}#riesgos .reading{padding:4pt 8pt;margin:4pt 0}#riesgos h3{margin:5pt 0 2pt}#riesgos p,#riesgos li{margin-top:2pt;margin-bottom:2pt}</style></head><body>
+
+</style></head><body>
 
 <section class="cover">
   <div class="brand">MODELO JMR<small>Análisis fundamental · V2</small></div>
@@ -117,7 +120,7 @@ a{color:var(--navy)}
 <section class="page toc-page">
   <h1>Contenido</h1>
   <ol class="toc">
-    <li><span class="num">01</span><a href="#introduccion">Introducción</a></li><li><span class="num">02</span><a href="#negocio">Modelo de negocio</a></li><li><span class="num">03</span><a href="#calidad">Calidad del negocio y de los resultados</a></li><li><span class="num">04</span><a href="#direccion">Equipo directivo y gestión del capital</a></li><li><span class="num">05</span><a href="#competencia">Competitividad</a></li><li><span class="num">06</span><a href="#ciclos">Los tres ciclos: empresa, macroeconomía y mercado</a></li><li><span class="num">07</span><a href="#riesgos">Riesgos</a></li><li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a MercadoLibre?</a></li><li><span class="num">09</span><a href="#tesis_contraria">Los alcistas frente a los bajistas</a></li><li><span class="num">10</span><a href="#supuestos">Supuestos y escenarios</a></li><li><span class="num">11</span><a href="#valoracion">Valoración</a></li><li><span class="num">12</span><a href="#conclusiones">Conclusiones y plan de seguimiento</a></li><li><span class="num">A</span><a href="#fuentes">Anexo: fuentes, limitaciones y glosario</a></li>
+    <li><span class="num">01</span><a href="#introduccion">Introducción</a></li><li><span class="num">02</span><a href="#negocio">Modelo de negocio</a></li><li><span class="num">03</span><a href="#calidad">Calidad del negocio</a></li><li><span class="num">04</span><a href="#direccion">Equipo directivo y gestión del capital</a></li><li><span class="num">05</span><a href="#competencia">Competitividad</a></li><li><span class="num">06</span><a href="#ciclos">Los tres ciclos: empresa, macroeconomía y mercado</a></li><li><span class="num">07</span><a href="#riesgos">Riesgos</a></li><li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a la empresa?</a></li><li><span class="num">09</span><a href="#tesis_contraria">Los alcistas frente a los bajistas</a></li><li><span class="num">10</span><a href="#supuestos">Supuestos y escenarios</a></li><li><span class="num">11</span><a href="#valoracion">Valoración</a></li><li><span class="num">12</span><a href="#conclusiones">Conclusiones y plan de seguimiento</a></li><li><span class="num">A</span><a href="#fuentes">Anexo: fuentes, limitaciones y glosario</a></li>
   </ol>
 </section>
 
@@ -161,7 +164,7 @@ a{color:var(--navy)}
 <p>El costo de servir a un usuario fintech activo es de unos US$1 al mes y estable desde el 1T de 2025, mientras crecen las transacciones, productos e ingresos por usuario. La cartera de crédito creció 62 % a ~US$18.000 millones, con NIMAL de 20,1 % (1 punto menos por el aumento de la tarjeta de crédito, ahora 47 % de la cartera). La empresa dice que la calidad de activos sigue «robusta». En México es el mayor banco digital por usuarios activos y cuenta con la mayor cartera de crédito entre las fintech; en Argentina casi 80 % de los adultos son usuarios activos de Mercado Pago, y en Brasil supera a todos sus competidores en NPS con un liderazgo significativo frente a los bancos tradicionales.</p>
 <h3>Cómo se financia</h3>
 <p>La empresa financia la cartera de crédito con depósitos de clientes, préstamos y securitizaciones, y las operaciones con bonos corporativos. El 14-sep-2026 colocó US$1.000 millones en bonos al 5,850 % con vencimiento en 2036. El libro de valoración cuenta como deuda solo las notas corporativas y los arrendamientos financieros (US$2.369 millones), porque los préstamos que financian el crédito tienen su costo reflejado en el resultado operativo; incluir toda la deuda restaría unos US$213 por acción y sería un doble conteo, según el libro.</p></section>
-<section class="chapter" id="calidad"><div class="kicker">Sección 03</div><h1>Calidad del negocio y de los resultados</h1><p><span>Lo esencial</span></p>
+<section class="chapter" id="calidad"><div class="kicker">Sección 03</div><h1>Calidad del negocio</h1><p><span>Lo esencial</span></p>
 <ul>
 <li>La trayectoria de ingresos 2023–2025 es fuerte; la del margen operativo reciente es descendente.</li>
 <li>El flujo de caja operativo no puede interpretarse sin ajustar por fondos de clientes, fondeo, depósitos y cartera crediticia.</li>
@@ -268,7 +271,7 @@ a{color:var(--navy)}
 <p>La R8 estimaba un riesgo de doble conteo en el puente de fondeo, y la auditoría R9/R10 lo mantiene abierto: clasificar pasivos financieros como operación puede ser razonable cuando el costo ya está en EBIT, pero debe conciliarse con la cartera que financian, reservas, efectivo restringido y capital regulatorio. No es válido quitar la deuda y olvidar el activo financiero; tampoco descontar de nuevo fondeo cuyo costo ya afectó el flujo.</p>
 <aside class="reading"><strong>Nuestra lectura.</strong> El mayor riesgo de precio y el mayor riesgo de método no siempre son el mismo. La caída del margen afecta el valor de operaciones; la clasificación de la fintech afecta el puente a valor patrimonial. Ambos necesitan pruebas separadas.</aside>
 <h3>Detalle documental y evidencia de R1</h3><div class="essential"><div class="label">Lo esencial</div><ul><li>El riesgo central es doble: que el margen no se recupere cuando la escala llegue, y que el crédito (cartera de ~US$18.000 M creciendo 62 %) genere pérdidas en un ciclo adverso.</li><li>El riesgo país (Argentina, Brasil, México), los tipos de cambio y la competencia internacional completan el cuadro.</li><li>La transición de CEO ya ocurrió y es planificada.</li></ul></div><p>La tabla ordena los riesgos por su efecto potencial sobre el flujo de caja y el valor. La gravedad es un juicio del autor, no una cifra oficial.</p><table><thead><tr><th>Riesgo</th><th>Gravedad</th><th>Evidencia (fuente oficial)</th><th>Cómo se materializa</th></tr></thead><tbody><tr><td>Margen que no se recupera</td><td>Alta</td><td>Resultado operativo −6 % interanual y margen de 6,3 % en el 3T; margen neto de envíos −200 pb del GMV; marketing de afiliados al alza</td><td>Valor menor si el crecimiento no se convierte en rentabilidad</td></tr><tr><td>Riesgo de crédito</td><td>Alta</td><td>Cartera de ~US$18.000 M (+62 %); tarjeta de crédito 47 % de la cartera; NIMAL −1 punto; la empresa dice que la calidad de activos es robusta</td><td>Mayor provisión y pérdidas en un ciclo adverso</td></tr><tr><td>Riesgo país y tipo de cambio</td><td>Media-alta</td><td>10-K: controles de cambio en Argentina; crecimiento reportado 45 % vs. 41 % en moneda neutral</td><td>Menores ingresos en dólares y dificultades de remesa</td></tr><tr><td>Competencia internacional</td><td>Media-alta</td><td>10-K: jugadores internacionales expanden e-commerce en Brasil y México; barreras bajas</td><td>Presión de precio y de envío gratis</td></tr><tr><td>Regulación bancaria y de pagos</td><td>Media</td><td>Garantías obligatorias en bancos centrales (US$12.430 M en Brasil); regulación de fintech en varios países</td><td>Requisitos de capital y límites de producto</td></tr><tr><td>Ejecución logística</td><td>Media</td><td>13 centros Metro nuevos en un año; capacidad añadida antes de la temporada alta</td><td>Capacidad ociosa o costos mayores</td></tr><tr><td>Consumo débil y reformas tributarias</td><td>Media</td><td>Reforma tributaria en México frenó el ritmo del GMV; consumo suave en Argentina</td><td>Crecimiento menor</td></tr><tr><td>Valor terminal</td><td>Media</td><td>75 % del valor operativo Base</td><td>La valoración depende del largo plazo</td></tr></tbody></table><h3>Cómo se combinan</h3><p>La secuencia de riesgo relevante es: (1) el consumo se debilita en Brasil y México; (2) la empresa mantiene el envío gratis y el marketing para defender la cuota frente a competidores internacionales; (3) el margen operativo se queda en 5–6 %; (4) las provisiones de crédito suben con el desempleo y las tasas; (5) el mercado, que ya paga por el crecimiento, aplica un descuento aún mayor por riesgo país. No exige que el crecimiento desaparezca: basta que no se convierta en margen.</p><p>En contra: ingresos +45 %, cuota creciente, costo por envío y por usuario a la baja y un precio por debajo del precio con margen de seguridad.</p><h3>Qué no sabemos</h3><ul><li>Pérdidas de crédito por cohortes y por país más allá de lo que informa la empresa (N/D).</li><li>Cuota de mercado por país y categoría (N/D).</li><li>Efecto de la reforma tributaria mexicana sobre el margen (N/D).</li></ul></section>
-<section class="chapter" id="destruccion"><div class="kicker">Sección 08</div><h1>¿Qué podría destruir a MercadoLibre?</h1><p><span>Lo esencial</span></p>
+<section class="chapter" id="destruccion"><div class="kicker">Sección 08</div><h1>¿Qué podría destruir a la empresa?</h1><p><span>Lo esencial</span></p>
 <ul>
 <li>Una corrección de precio no equivale a daño permanente del negocio.</li>
 <li>Un deterioro estructural sostenido de margen y crédito sí puede invalidar el DCF central.</li>

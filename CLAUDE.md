@@ -21,3 +21,5 @@ Leer `docs/OPERACION_FLOYD_NUEVAS_EMPRESAS.md` junto al contrato 1.5. Ejecutar e
 
 ## Bancos, aseguradoras y holdings
 Antes de copiar una plantilla, clasificar por actividad y leer `docs/procesos-sectoriales/README.md` y la guía del perfil. Bancos: FCFE/capital a Ke; aseguradoras: equity distribuible/solvencia a Ke; holdings: SOTP atribuible por participadas. Registrar `perfilEmpresa`; ejecutar `Modelo-JMR-datos/scripts/preflight_sectorial.cjs`. No usar Ginsu industrial ni sus múltiplos por defecto. Un proceso definido no certifica plantilla, adaptador de app ni R6; mantener candidato mientras falten controles.
+
+**Diseño de informes JMR V2 (regla permanente, 3-dic-2026):** los PDF/HTML de `jmr-v2/informes/` usan exactamente la hoja de estilos oficial `docs/v2/metodologia/jmr-informe.css` del repo Modelo-JMR-V2 (referencia inmutable MELI R10). No se admiten estilos por empresa.

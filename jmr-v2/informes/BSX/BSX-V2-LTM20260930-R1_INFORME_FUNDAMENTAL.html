@@ -1,68 +1,71 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><title>Boston Scientific · Informe fundamental · Modelo JMR V2</title><style>
+/* Diseño oficial JMR V2 · referencia inmutable MELI R10 (40 p). Liberation Serif + Liberation Sans. No modificar por empresa. */
 :root{--blue:#5b8baa;--navy:#1c344a;--ink:#1e2830;--pale:#a8c3d3;--sand:#c5a383;--muted:#7b868f;--wash:#f1f5f7}
-@page{size:A4;margin:16mm 15mm 16mm;@bottom-left{content:"Modelo JMR V2 · Boston Scientific · R1 · aprobada por el propietario · sin auditoría independiente";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:counter(page);font:7pt "Liberation Sans",Arial,sans-serif;color:#555}}
+@page{size:A4;margin:16mm 15mm 16mm;@bottom-left{content:"Modelo JMR V2 · Boston Scientific · Aprobada por el propietario";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:none}}
 @page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box}
-body{margin:0;background:white;color:var(--ink);font:10pt/1.43 "Liberation Serif",Georgia,serif}
-p{margin:0 0 7.5pt;orphans:3;widows:3}
+body{margin:0;background:white;color:var(--ink);font:9.7pt/1.42 "Liberation Serif",Georgia,serif}
+p{margin:0 0 7pt;orphans:3;widows:3}
 h1,h2,h3,h4{break-after:avoid}
 .cover{page:cover;break-after:page;height:297mm;min-height:297mm;background:var(--blue);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:29mm 22mm 21mm}
 .cover .brand{font:700 10pt/1.45 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
 .cover .brand small{display:block;font:400 8pt/1.4 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
-.cover .middle h1{font:normal 40pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
-.cover .middle p{font:italic 17pt/1.37 "Liberation Serif",Georgia,serif;max-width:146mm;margin:0;color:white}
+.cover .middle h1{font:normal 39pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
+.cover .middle p{font:italic 17pt/1.37 "Liberation Serif",Georgia,serif;max-width:141mm;margin:0;color:white}
 .cover .bottom{border-top:.6pt solid #b9d3e1;padding-top:12pt;display:flex;justify-content:space-between;font:7.2pt "Liberation Sans",Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:white}
 .page,.chapter{break-before:page}
-.profile{counter-reset:page 1}
-.kicker,.label{font:7.8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
-.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:7pt;margin:5pt 0 11pt}
+.kicker,.label{font:8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
+.profile>.kicker{margin-bottom:3pt}
+.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:6pt 0 18pt}
 .profile-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:10mm}
-.profile .thesis{font:italic 11.4pt/1.40 "Liberation Serif",Georgia,serif;margin:6pt 0 11pt}
-.profile .left p{font-size:9.6pt;line-height:1.40;margin:0 0 7pt}
-.profile .right>div{border-top:.6pt solid #d4e0e6;padding:5pt 0}
+.profile .thesis{font:italic 12.6pt/1.42 "Liberation Serif",Georgia,serif;margin:8pt 0 14pt}
+.profile p{font-size:10pt;line-height:1.43}
+.profile .right>div{border-top:.6pt solid #d4e0e6;padding:6.5pt 0}
 .profile .right>div:first-child{border-top:2pt solid var(--ink)}
-.profile .right .label{font-size:6.9pt}
-.profile .right strong{display:block;font:normal 11.8pt "Liberation Serif",Georgia,serif;margin-top:3.5pt;color:var(--ink)}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;border-top:.8pt solid var(--ink);padding:9pt 4pt;margin:10pt 0 8pt}
-.metrics small{display:block;color:var(--muted);font:6.5pt "Liberation Sans",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:4pt}
-.metrics strong{font:normal 10.8pt "Liberation Serif",Georgia,serif}
-.stock{border-top:.5pt solid #d4dee3;padding-top:8pt;margin:0;break-inside:avoid}
-.stock img{max-width:100%;height:auto;max-height:62mm;display:block;margin:4pt auto 3pt}
+.profile .right .label{font-size:7.2pt}
+.profile .right strong{display:block;font:normal 12pt "Liberation Serif",Georgia,serif;margin-top:4pt;color:var(--ink)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;border-top:.8pt solid var(--ink);padding:10pt 4pt;margin:12pt 0 10pt}
+.metrics small{display:block;color:var(--muted);font:6.5pt "Liberation Sans",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:5pt}
+.metrics strong{font:normal 11pt "Liberation Serif",Georgia,serif}
+.stock{border-top:.5pt solid #d4dee3;padding-top:9pt;margin:0 30pt;break-inside:avoid}
+.stock img{max-width:100%;height:auto;max-height:49mm;display:block;margin:4pt auto 3pt}
 .stock figcaption,figure figcaption,.source{font:7pt/1.32 "Liberation Sans",Arial,sans-serif;color:#697984;text-align:center;margin-top:4pt}
-.source{text-align:left;margin:-2pt 0 8pt}
-.legal h1,.toc-page h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:10pt;margin:0 0 16pt}
-.legal p{font:9.2pt/1.48 "Liberation Serif",Georgia,serif;color:#4a5560;margin:0 0 10pt}
-.legal h3{color:var(--blue);font:7.8pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
+.legal h1,.toc-page h1{font:normal 26pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:0 0 4pt}
+.legal h1+p{margin-top:2pt}
+.legal p{font:10pt/1.45 "Liberation Serif",Georgia,serif;color:var(--ink);margin:0 0 10pt}
+.legal h3{color:var(--blue);font:9pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
 .toc{padding:0;margin:4pt 0 0;list-style:none}
-.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:8.8pt 0;font:13pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
-.toc .num{color:var(--blue);font:10pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
+.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:9pt 0;font:10.5pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
+.toc .num{color:var(--blue);font:8pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
 .toc a{color:inherit;text-decoration:none}
-.chapter>.kicker{margin-bottom:6pt}
-.chapter>h1{font:normal 26pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:9pt;margin:0 0 14pt}
-.chapter p{font-size:9.8pt;line-height:1.43}
+.chapter>.kicker{margin-bottom:9pt}
+.chapter>h1{font:normal 25pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:10pt;margin:0 0 14pt}
 .chapter h2{font:italic bold 12pt "Liberation Serif",Georgia,serif;margin:14pt 0 6pt}
 .chapter h3,.chapter h4{font:italic bold 10.5pt "Liberation Serif",Georgia,serif;margin:12pt 0 5pt}
-.chapter ul,.chapter ol{padding-left:18pt;margin:6pt 0 9pt}
-.chapter li{margin:2.5pt 0;font-size:9.6pt}
-.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:9pt 11pt;margin:10pt 0 13pt;break-inside:avoid}
-.essential .label,.essential .kicker{font-size:7.2pt}
-.essential ul{font:8.1pt/1.42 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:5pt 0 0}
-.essential li{margin:2.5pt 0;font-size:8.1pt}
-.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-style:italic;break-inside:avoid}
-table{border-collapse:collapse;width:100%;max-width:100%;margin:7pt 0 8pt;font:7.5pt/1.28 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.chapter ul,.chapter ol{padding-left:18pt;margin:7pt 0 9pt;font-size:10pt;line-height:1.5}
+.chapter li{margin:2pt 0}
+.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:7pt 10pt 9pt;margin:0 0 13pt;break-inside:avoid}
+.essential .label,.essential .kicker{font-size:7pt}
+.essential ul{font:8pt/1.375 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:6pt 0 0}
+.essential li{margin:3pt 0}
+.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-size:10pt;font-style:italic;break-inside:avoid}
+table{border-collapse:collapse;width:100%;max-width:100%;margin:8pt 0;font:7.4pt/1.3 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
 thead{display:table-header-group}
 th{background:var(--blue);color:white;text-align:left;font-weight:bold}
-tbody th{background:#edf2f5;color:var(--navy);font-weight:600;text-align:left}
-th,td{padding:3.2pt 4pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
+th,td{padding:3.3pt 4pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
 tbody tr:nth-child(even){background:#f8fafb}
 td.num,th.num{text-align:right}
-tr.total,tr.total td,tr.total th{background:var(--wash);font-weight:bold}
+tr.total{background:var(--wash);font-weight:bold}
 tr{break-inside:avoid}
-figure{margin:10pt 0;break-inside:avoid;text-align:center}
-.chapter img{display:block;max-width:100%;max-height:90mm;width:auto;height:auto;margin:auto;object-fit:contain}
-.small{font-size:8.2pt;line-height:1.38;color:#4a5560}
+figure{margin:9.7pt 30pt;break-inside:avoid}
+.chapter img{display:block;max-width:100%;max-height:92mm;width:auto;height:auto;margin:auto;object-fit:contain}
+.scenarios{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;break-inside:avoid}
+.scenario{border-top:2pt solid var(--blue);padding-top:6pt}
+.scenario strong{font-size:18pt}
 a{color:var(--navy)}
+@media screen{body{max-width:900px;margin:auto;padding:20px}.cover{min-height:80vh;height:auto}}
+
 </style></head><body>
 <section class="cover">
   <div class="brand">MODELO JMR<small>Análisis fundamental · V2</small></div>
@@ -117,8 +120,8 @@ a{color:var(--navy)}
   <li><span class="num">05</span><a href="#competencia">Competitividad</a></li>
   <li><span class="num">06</span><a href="#ciclos">Los tres ciclos: empresa, macroeconomía y mercado</a></li>
   <li><span class="num">07</span><a href="#riesgos">Riesgos</a></li>
-  <li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a Boston Scientific?</a></li>
-  <li><span class="num">09</span><a href="#tesis_contraria">Los alcistas vs. los bajistas</a></li>
+  <li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a la empresa?</a></li>
+  <li><span class="num">09</span><a href="#tesis_contraria">Los alcistas frente a los bajistas</a></li>
   <li><span class="num">10</span><a href="#supuestos">Supuestos y escenarios</a></li>
   <li><span class="num">11</span><a href="#valoracion">Valoración</a></li>
   <li><span class="num">12</span><a href="#conclusiones">Conclusiones y plan de seguimiento</a></li>
@@ -282,7 +285,7 @@ a{color:var(--navy)}
 <p class="source">Fuente: Item 1A Risk Factors del Form 10-K FY2025 y Form 10-Q 3T26, Forms 8-K 2026 y elaboración JMR.</p>
 <div class="reading"><strong>Nuestra lectura.</strong> A diferencia de otros emisores donde el principal riesgo es macroeconómico, en Boston Scientific los tres mayores riesgos de los próximos 24 meses son internos o sectoriales: recuperar credibilidad tras el ciberataque, defender cuota en PFA/Watchman y ejecutar Penumbra sin deteriorar el balance.</div>
 </section>
-<section class="chapter" id="destruccion"><div class="kicker">SECCIÓN 08</div><h1>¿Qué podría destruir a Boston Scientific?</h1>
+<section class="chapter" id="destruccion"><div class="kicker">SECCIÓN 08</div><h1>¿Qué podría destruir a la empresa?</h1>
 <div class="essential"><div class="label">Lo esencial</div><ul><li>Distinguimos tres niveles de daño: (1) corrección de valoración (ya ocurrida en 2026: −58,8 %), (2) deterioro prolongado de franquicia (estancamiento en 1–3 % y margen GAAP hacia 15–16 %) y (3) ruptura existencial (solo verosímil ante una crisis simultánea de seguridad clínica/FDA, pérdida de grado de inversión y fracaso en Penumbra).</li><li>Rutas concretas de destrucción de capital: obsolescencia o seguridad adversa en FARAPULSE/Watchman, una crisis fabril/cibernética recurrente con decretos de consentimiento de la FDA, o un ciclo de M&A apalancado que repita el trauma post-Guidant de 2006–2012.</li><li>Cuatro pruebas de estrés ilustrativas (NO oficiales, sin probabilidad asignada) ejecutadas con el motor V2 sitúan el valor entre USD 11,45 y USD 15,40 por acción (−63 % a −73 % frente a USD 41,98).</li></ul></div>
 <h3>Tres niveles de daño: corrección, deterioro y ruptura</h3>
 <p><strong>Nivel 1 — Corrección de valoración (sin daño terminal):</strong> es lo ocurrido entre enero y noviembre de 2026. Cuando una compañía que cotizaba a 35× EBITDA pasa a crecer 3–4 % en un entorno de tasas al 5 %, el mercado ajusta el múltiplo sin que el negocio desaparezca. <strong>Nivel 2 — Deterioro estructural de franquicia:</strong> ocurre si la competencia en PFA (Medtronic Affera, J&amp;J Varipulse Pro) y LAAO (Abbott Amulet 360) convierte esas dos categorías en mercados de precio plano, mientras BSX sigue necesitando gastar >USD 2.000 M anuales en M&amp;A solo para sostener el volumen, hundiendo el ROIC por debajo del WACC de forma crónica. <strong>Nivel 3 — Ruptura existencial o de capital permanente:</strong> el precedente histórico existe dentro de la propia compañía: tras la adquisición apalancada de Guidant en 2006 (USD 27.000 M) seguida de problemas de calidad en desfibriladores y stents, la acción de BSX perdió más del 80 % y tardó más de una década en recuperarse.</p>
@@ -300,7 +303,7 @@ a{color:var(--navy)}
 <figure><img src="../../imagenes/BSX/BSX-V2-LTM20260930-R1_estres.png" alt="estres.png"><figcaption>Comparativa visual de las cuatro pruebas de estrés ilustrativas (NO oficiales) frente al valor Base (USD 38,49) y el cierre (USD 41,98).</figcaption></figure>
 <div class="reading"><strong>Nuestra lectura.</strong> Una quiebra operativa es improbable por la amplitud clínica de BSX, pero una destrucción permanente de 50–70 % del capital accionario desde USD 41,98 sí es perfectamente factible si coinciden una integración deficiente de Penumbra con erosión en PFA/Watchman.</div>
 </section>
-<section class="chapter" id="tesis_contraria"><div class="kicker">SECCIÓN 09</div><h1>Los alcistas vs. los bajistas</h1>
+<section class="chapter" id="tesis_contraria"><div class="kicker">SECCIÓN 09</div><h1>Los alcistas frente a los bajistas</h1>
 <div class="essential"><div class="label">Lo esencial</div><ul><li>Los alcistas ven una franquicia MedTech de primera línea vendiéndose a ~13,3× EV/EBITDA tras un bache transitorio (ciberataque) y antes de sumar el crecimiento de Penumbra (+17 % anual).</li><li>Los bajistas ven el fin del ciclo extraordinario de FARAPULSE/Watchman, un apalancamiento creciente para pagar ~10× ventas por Penumbra en el peor momento de tasas, tres recortes seguidos de guía y baja conversión a ROIC contable.</li><li>Balance de asimetría: a USD 41,98 la relación riesgo/retorno es ligeramente desfavorable frente a nuestro Base independiente (USD 38,49); la asimetría solo pasa a ser claramente favorable cerca del margen de seguridad (USD 25,02–30,00) o tras pruebas tangibles de recuperación en 2027.</li></ul></div>
 <h3>El debate central: alcistas frente a bajistas</h3>
 <table>

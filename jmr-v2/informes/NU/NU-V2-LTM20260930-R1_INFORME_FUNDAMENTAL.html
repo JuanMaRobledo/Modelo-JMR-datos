@@ -1,70 +1,73 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><title>Nu Holdings Ltd. · Modelo JMR V2</title>
 <style>
+/* Diseño oficial JMR V2 · referencia inmutable MELI R10 (40 p). Liberation Serif + Liberation Sans. No modificar por empresa. */
 :root{--blue:#5b8baa;--navy:#1c344a;--ink:#1e2830;--pale:#a8c3d3;--sand:#c5a383;--muted:#7b868f;--wash:#f1f5f7}
-@page{size:A4;margin:16mm 15mm 16mm;@bottom-left{content:"Modelo JMR V2 · NU · R1 · aprobada por el propietario · sin auditoría independiente";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:counter(page);font:7pt "Liberation Sans",Arial,sans-serif;color:#555}}
+@page{size:A4;margin:16mm 15mm 16mm;@bottom-left{content:"Modelo JMR V2 · Nu Holdings Ltd. · Aprobada por el propietario";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:none}}
 @page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box}
-body{margin:0;background:white;color:var(--ink);font:10pt/1.43 "Liberation Serif",Georgia,serif}
-p{margin:0 0 7.5pt;orphans:3;widows:3}
+body{margin:0;background:white;color:var(--ink);font:9.7pt/1.42 "Liberation Serif",Georgia,serif}
+p{margin:0 0 7pt;orphans:3;widows:3}
 h1,h2,h3,h4{break-after:avoid}
 .cover{page:cover;break-after:page;height:297mm;min-height:297mm;background:var(--blue);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:29mm 22mm 21mm}
 .cover .brand{font:700 10pt/1.45 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
 .cover .brand small{display:block;font:400 8pt/1.4 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
-.cover .middle h1{font:normal 40pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
+.cover .middle h1{font:normal 39pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
 .cover .middle p{font:italic 17pt/1.37 "Liberation Serif",Georgia,serif;max-width:141mm;margin:0;color:white}
 .cover .bottom{border-top:.6pt solid #b9d3e1;padding-top:12pt;display:flex;justify-content:space-between;font:7.2pt "Liberation Sans",Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:white}
 .page,.chapter{break-before:page}
-.profile{counter-reset:page 1}
-.kicker,.label{font:7.8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
-.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:6pt 0 12pt}
+.kicker,.label{font:8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
+.profile>.kicker{margin-bottom:3pt}
+.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:6pt 0 18pt}
 .profile-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:10mm}
-.profile .thesis{font:italic 11.8pt/1.42 "Liberation Serif",Georgia,serif;margin:8pt 0 12pt}
-.profile p{line-height:1.43}
-.profile .right>div{border-top:.6pt solid #d4e0e6;padding:5.5pt 0}
+.profile .thesis{font:italic 12.6pt/1.42 "Liberation Serif",Georgia,serif;margin:8pt 0 14pt}
+.profile p{font-size:10pt;line-height:1.43}
+.profile .right>div{border-top:.6pt solid #d4e0e6;padding:6.5pt 0}
 .profile .right>div:first-child{border-top:2pt solid var(--ink)}
-.profile .right .label{font-size:7pt}
+.profile .right .label{font-size:7.2pt}
 .profile .right strong{display:block;font:normal 12pt "Liberation Serif",Georgia,serif;margin-top:4pt;color:var(--ink)}
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;border-top:.8pt solid var(--ink);padding:10pt 4pt;margin:12pt 0 10pt}
 .metrics small{display:block;color:var(--muted);font:6.5pt "Liberation Sans",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:5pt}
 .metrics strong{font:normal 11pt "Liberation Serif",Georgia,serif}
-.stock{border-top:.5pt solid #d4dee3;padding-top:9pt;margin:0;break-inside:avoid}
+.stock{border-top:.5pt solid #d4dee3;padding-top:9pt;margin:0 30pt;break-inside:avoid}
 .stock img{max-width:100%;height:auto;max-height:49mm;display:block;margin:4pt auto 3pt}
 .stock figcaption,figure figcaption,.source{font:7pt/1.32 "Liberation Sans",Arial,sans-serif;color:#697984;text-align:center;margin-top:4pt}
-.legal h1,.toc-page h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:10pt;margin:0 0 16pt}
-.legal p{font:9.2pt/1.48 "Liberation Serif",Georgia,serif;color:#4a5560;margin:0 0 10pt}
-.legal h3{color:var(--blue);font:7.8pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
+.legal h1,.toc-page h1{font:normal 26pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:0 0 4pt}
+.legal h1+p{margin-top:2pt}
+.legal p{font:10pt/1.45 "Liberation Serif",Georgia,serif;color:var(--ink);margin:0 0 10pt}
+.legal h3{color:var(--blue);font:9pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
 .toc{padding:0;margin:4pt 0 0;list-style:none}
-.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:9pt 0;font:13pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
-.toc .num{color:var(--blue);font:10pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
+.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:9pt 0;font:10.5pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
+.toc .num{color:var(--blue);font:8pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
 .toc a{color:inherit;text-decoration:none}
-.chapter>.kicker{margin-bottom:6pt}
-.chapter>h1{font:normal 26pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:9pt;margin:0 0 14pt}
+.chapter>.kicker{margin-bottom:9pt}
+.chapter>h1{font:normal 25pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:10pt;margin:0 0 14pt}
 .chapter h2{font:italic bold 12pt "Liberation Serif",Georgia,serif;margin:14pt 0 6pt}
 .chapter h3,.chapter h4{font:italic bold 10.5pt "Liberation Serif",Georgia,serif;margin:12pt 0 5pt}
-.chapter ul,.chapter ol{padding-left:18pt;margin:7pt 0 9pt}
-.chapter li{margin:3pt 0}
-.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:9pt 11pt;margin:10pt 0 13pt;break-inside:avoid}
-.essential .label,.essential .kicker{font-size:7.2pt}
-.essential ul{font:8.2pt/1.42 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:5pt 0 0}
-.essential li{margin:2.5pt 0}
-.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-style:italic;break-inside:avoid}
-table{border-collapse:collapse;width:100%;max-width:100%;margin:8pt 0;font:7.6pt/1.3 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.chapter ul,.chapter ol{padding-left:18pt;margin:7pt 0 9pt;font-size:10pt;line-height:1.5}
+.chapter li{margin:2pt 0}
+.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:7pt 10pt 9pt;margin:0 0 13pt;break-inside:avoid}
+.essential .label,.essential .kicker{font-size:7pt}
+.essential ul{font:8pt/1.375 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:6pt 0 0}
+.essential li{margin:3pt 0}
+.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-size:10pt;font-style:italic;break-inside:avoid}
+table{border-collapse:collapse;width:100%;max-width:100%;margin:8pt 0;font:7.4pt/1.3 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
 thead{display:table-header-group}
 th{background:var(--blue);color:white;text-align:left;font-weight:bold}
-th,td{padding:3.5pt 4.5pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
+th,td{padding:3.3pt 4pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
 tbody tr:nth-child(even){background:#f8fafb}
 td.num,th.num{text-align:right}
 tr.total{background:var(--wash);font-weight:bold}
 tr{break-inside:avoid}
-figure{margin:10pt 0;break-inside:avoid}
+figure{margin:9.7pt 30pt;break-inside:avoid}
 .chapter img{display:block;max-width:100%;max-height:92mm;width:auto;height:auto;margin:auto;object-fit:contain}
 .scenarios{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;break-inside:avoid}
 .scenario{border-top:2pt solid var(--blue);padding-top:6pt}
 .scenario strong{font-size:18pt}
 a{color:var(--navy)}
 @media screen{body{max-width:900px;margin:auto;padding:20px}.cover{min-height:80vh;height:auto}}
-</style><style>.reading{padding:7pt 10pt;margin:8pt 0}table{margin:6pt 0}.chapter h3,.chapter h4{margin:9pt 0 4pt}.chapter ul,.chapter ol{margin:5pt 0 6pt}.chapter p{margin:5pt 0}.chapter img{max-height:66mm}.chapter figure{margin:5pt 0}.chapter p{margin:4pt 0}.chapter li{margin:1pt 0}.chapter td,.chapter th{padding-top:1.6pt;padding-bottom:1.6pt}.reading{padding:5pt 9pt;margin:5pt 0}.chapter>h1{margin-bottom:8pt;padding-bottom:5pt}.chapter h3{margin:7pt 0 3pt}.essential{margin-bottom:6pt}#riesgos p,#conclusiones p{margin:3pt 0}#riesgos li,#conclusiones li{margin:0.5pt 0}#riesgos td,#riesgos th,#conclusiones td,#conclusiones th{padding:1.2pt 3.5pt}#riesgos .reading,#conclusiones .reading{padding:4pt 8pt;margin:4pt 0}#riesgos h3,#conclusiones h3{margin:5pt 0 2pt}#riesgos p,#riesgos li,#riesgos td,#riesgos th{font-size:91%}#riesgos p,#riesgos li{line-height:1.28}#riesgos>h1,#conclusiones>h1{margin-bottom:6pt;padding-bottom:4pt}#riesgos table,#conclusiones table{margin:3pt 0}#direccion p,#direccion li,#direccion td,#direccion th{font-size:83%;margin-top:2pt;margin-bottom:2pt}#direccion table{margin:3pt 0}#ciclos p,#ciclos li,#ciclos td,#ciclos th,#supuestos p,#supuestos li,#supuestos td,#supuestos th{font-size:91%}#direccion .reading,#ciclos .reading,#supuestos .reading{padding:4pt 8pt;margin:4pt 0}#direccion h3,#ciclos h3,#supuestos h3{margin:5pt 0 2pt}#riesgos p,#riesgos li,#riesgos td,#riesgos th{font-size:90%}#riesgos table{margin:3pt 0}#riesgos .reading{padding:4pt 8pt;margin:4pt 0}#riesgos h3{margin:5pt 0 2pt}#riesgos p,#riesgos li{margin-top:2pt;margin-bottom:2pt}#calidad td,#calidad th{padding:.8pt 3pt;font-size:84%}#calidad p{margin:3pt 0}#calidad table{margin:2pt 0}#tesis_contraria p,#tesis_contraria li,#tesis_contraria td{font-size:92%;margin-top:2pt;margin-bottom:2pt}#tesis_contraria .reading{padding:4pt 8pt;margin:3pt 0}#valoracion td,#valoracion th{padding:1pt 3pt}#valoracion table{margin:3pt 0}#valoracion p{margin:3pt 0}#calidad td,#calidad th{padding:.3pt 3pt;font-size:80%}#calidad .reading{padding:3pt 7pt;margin:3pt 0}#calidad img{max-height:52mm}#destruccion img{max-height:52mm}#destruccion p,#destruccion td,#destruccion th{font-size:93%}#destruccion table{margin:3pt 0}#destruccion .reading{padding:3pt 8pt;margin:3pt 0}#valoracion td,#valoracion th{padding:.5pt 3pt}#valoracion table:last-of-type td{font-size:86%}</style></head><body>
+
+</style></head><body>
 
 <section class="cover">
   <div class="brand">MODELO JMR<small>Análisis fundamental · V2</small></div>
@@ -117,7 +120,7 @@ a{color:var(--navy)}
 <section class="page toc-page">
   <h1>Contenido</h1>
   <ol class="toc">
-    <li><span class="num">01</span><a href="#introduccion">Introducción</a></li><li><span class="num">02</span><a href="#negocio">Modelo de negocio</a></li><li><span class="num">03</span><a href="#calidad">Calidad del negocio y de los resultados</a></li><li><span class="num">04</span><a href="#direccion">Equipo directivo y gestión del capital</a></li><li><span class="num">05</span><a href="#competencia">Competitividad</a></li><li><span class="num">06</span><a href="#ciclos">Los tres ciclos: empresa, macroeconomía y mercado</a></li><li><span class="num">07</span><a href="#riesgos">Riesgos</a></li><li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a Nu Holdings?</a></li><li><span class="num">09</span><a href="#tesis_contraria">Los alcistas frente a los bajistas</a></li><li><span class="num">10</span><a href="#supuestos">Supuestos y escenarios</a></li><li><span class="num">11</span><a href="#valoracion">Valoración</a></li><li><span class="num">12</span><a href="#conclusiones">Conclusiones y plan de seguimiento</a></li><li><span class="num">A</span><a href="#fuentes">Anexo: fuentes, limitaciones y glosario</a></li>
+    <li><span class="num">01</span><a href="#introduccion">Introducción</a></li><li><span class="num">02</span><a href="#negocio">Modelo de negocio</a></li><li><span class="num">03</span><a href="#calidad">Calidad del negocio</a></li><li><span class="num">04</span><a href="#direccion">Equipo directivo y gestión del capital</a></li><li><span class="num">05</span><a href="#competencia">Competitividad</a></li><li><span class="num">06</span><a href="#ciclos">Los tres ciclos: empresa, macroeconomía y mercado</a></li><li><span class="num">07</span><a href="#riesgos">Riesgos</a></li><li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a la empresa?</a></li><li><span class="num">09</span><a href="#tesis_contraria">Los alcistas frente a los bajistas</a></li><li><span class="num">10</span><a href="#supuestos">Supuestos y escenarios</a></li><li><span class="num">11</span><a href="#valoracion">Valoración</a></li><li><span class="num">12</span><a href="#conclusiones">Conclusiones y plan de seguimiento</a></li><li><span class="num">A</span><a href="#fuentes">Anexo: fuentes, limitaciones y glosario</a></li>
   </ol>
 </section>
 
@@ -160,7 +163,7 @@ a{color:var(--navy)}
 <h3>Estructura de fondeo, liquidez y puente fintech</h3>
 <p>Al 30 de septiembre de 2026, los depósitos de clientes alcanzaron <strong>USD 47.487 M</strong> (RDB Brasil USD 37.564 M, depósitos a la vista USD 9.054 M, CDB USD 823 M), respaldados por una posición líquida consolidada de USD 13.772 M en efectivo y equivalentes más USD 21.152 M en valores soberanos y títulos financieros y USD 10.220 M en encajes del banco central. El ratio gerencial cartera neta / fondeo disponible (LDR neto) fue de apenas <strong>57 %</strong> (USD 24,7 B de crédito neto vs. USD 43,7 B de fondeo disponible). Adicionalmente, la matriz <strong>Nu Holdings Ltd.</strong> mantiene <strong>USD 2.100 M de caja y valores libres</strong> fuera de las subsidiarias reguladas (Slide 22, Form 6-K 3T26), sin bonos corporativos en el holding y con únicamente <strong>USD 68,5 M de pasivos por arrendamiento IFRS 16</strong>.</p>
 <div class="reading"><strong>Nuestra lectura.</strong> El negocio central de Nu combina la economía de una plataforma de software (eficiencia 19,3 %, costo USD 1,1/mes) con el balance de un originador de crédito masivo. Por ello, al valorarla como fintech operativa bajo Damodaran Simple Ginsu, es indispensable capturar dos realidades simultáneas: (1) excluir depósitos y letras financieras de la deuda corporativa para evitar doble conteo (su interés ya resta del EBIT), y (2) exigir una reinversión de capital acorde con el crecimiento de activos ponderados por riesgo (<em>Sales-to-Capital</em> de 1,7×, nunca un ratio de software puro de 4–5×).</div></section>
-<section class="chapter" id="calidad"><div class="kicker">Sección 03</div><h1>Calidad del negocio y de los resultados</h1><div class="essential"><div class="label">Lo esencial</div><ul>
+<section class="chapter" id="calidad"><div class="kicker">Sección 03</div><h1>Calidad del negocio</h1><div class="essential"><div class="label">Lo esencial</div><ul>
 <li>Los ingresos IFRS crecieron <strong>28,5× en seis años</strong>: de USD 737 M en FY2020 a <strong>USD 20.987 M en LTM sep-2026</strong> (+47,0 % interanual en 9M26), mientras el EBIT reportado pasó de −USD 92 M a <strong>USD 4.633 M</strong> (margen operativo 22,1 %).</li>
 <li>El margen operativo se comprimió <strong>−245 pb</strong> frente al máximo de FY2025 (24,5 %) porque el cargo por pérdidas crediticias (ECL) alcanzó <strong>USD 6.110 M en LTM</strong> (29,1 % de ingresos) y la mora 90+ subió a 7,3 %.</li>
 <li>La <strong>tasa efectiva de impuestos LTM cayó a 15,2 %</strong> (vs. 25,8 % en FY25 y 29,4 % en FY24) por beneficios fiscales de I+D (<em>Lei do Bem</em>) y reconocimiento de activos fiscales diferidos (USD 3.346 M); nuestro DCF la normaliza hasta la tasa marginal estatutaria de <strong>34,0 %</strong> en el año 10.</li>
@@ -301,7 +304,7 @@ a{color:var(--navy)}
 </tbody>
 </table>
 <div class="reading"><strong>Nuestra lectura.</strong> El riesgo de crédito y la normalización fiscal son inherentes al modelo de negocio y están internalizados en nuestro WACC (12,02 % → 12,02 %) y tasa marginal (34 %). El riesgo que podría invalidar la tesis no es una oscilación trimestral de mora, sino una ruptura simultánea de morosidad, regulación en Brasil y disciplina de gasto internacional.</div></section>
-<section class="chapter" id="destruccion"><div class="kicker">Sección 08</div><h1>¿Qué podría destruir a Nu Holdings?</h1><div class="essential"><div class="label">Lo esencial</div><ul><li><strong>Ciclo de crédito descontrolado:</strong> mora 90+ por encima de 10 % con crecimiento a la baja destruiría el margen y obligaría a recapitalizar subsidiarias; en nuestras pruebas, el valor cae hacia US$5,76–3,87 por acción.</li><li><strong>Choque regulatorio o fiscal en Brasil:</strong> topes severos a tasas de tarjetas y préstamos o una mayor alícuota bancaria (CSLL) dañarían la economía unitaria en el mercado que genera 90 % de los ingresos.</li><li><strong>Indisciplina de capital:</strong> quemar la caja del holding (USD 2,1 B) en subsidios en EE. UU. o en adquisiciones destructivas mientras cae el CET1 brasileño.</li><li>En la prueba más severa (retroceso: 0 % de crecimiento y margen de 12 %), el valor ilustrativo baja a <strong>US$3,87</strong> (−75,1 % vs. el Base).</li></ul></div><h3>Tres rutas cualitativas de destrucción de valor</h3>
+<section class="chapter" id="destruccion"><div class="kicker">Sección 08</div><h1>¿Qué podría destruir a la empresa?</h1><div class="essential"><div class="label">Lo esencial</div><ul><li><strong>Ciclo de crédito descontrolado:</strong> mora 90+ por encima de 10 % con crecimiento a la baja destruiría el margen y obligaría a recapitalizar subsidiarias; en nuestras pruebas, el valor cae hacia US$5,76–3,87 por acción.</li><li><strong>Choque regulatorio o fiscal en Brasil:</strong> topes severos a tasas de tarjetas y préstamos o una mayor alícuota bancaria (CSLL) dañarían la economía unitaria en el mercado que genera 90 % de los ingresos.</li><li><strong>Indisciplina de capital:</strong> quemar la caja del holding (USD 2,1 B) en subsidios en EE. UU. o en adquisiciones destructivas mientras cae el CET1 brasileño.</li><li>En la prueba más severa (retroceso: 0 % de crecimiento y margen de 12 %), el valor ilustrativo baja a <strong>US$3,87</strong> (−75,1 % vs. el Base).</li></ul></div><h3>Tres rutas cualitativas de destrucción de valor</h3>
 <p><strong>1. Espiral de morosidad y restricción de capital:</strong> en una fintech con USD 41,6 B de cartera minorista mayoritariamente sin garantía, el crecimiento rápido puede ocultar el deterioro real de las cosechas nuevas (efecto denominador). Si el desempleo en Brasil repunta y las cosechas 2025–2026 acumulan pérdidas muy superiores a lo previsto, el cargo ECL absorbería el margen bruto, erosionaría el CET1 hacia el mínimo regulatorio de 7,0 % y forzaría a frenar el crédito en el peor momento del ciclo.</p>
 <p><strong>2. Intervención regulatoria o tributaria sobre la renta del negocio:</strong> Brasil ya introdujo límites al interés rotativo de tarjetas de crédito (ley <em>Desenrola</em>, tope de 100 % del principal). Si el Congreso o el BCB impusieran techos más estrictos a préstamos personales, elevaran encajes no remunerados o eliminaran la deducibilidad de <em>Lei do Bem</em> junto con una mayor alícuota bancaria (CSLL), la rentabilidad estructural caería varios puntos porcentuales de forma permanente.</p>
 <p><strong>3. Dilución estratégica en EE. UU. y falla de gobierno dual-class:</strong> Estados Unidos es un cementerio de expansiones extranjeras en banca minorista (BBVA, HSBC y Santander salieron total o parcialmente del retail estadounidense). Dado que David Vélez concentra 74,4 % del voto, los accionistas minoritarios carecen de poder de veto si la dirección decidiera subsidiar agresivamente el crecimiento de Nu US durante años con pérdidas operativas crecientes.</p>
