@@ -23,7 +23,7 @@ Los ocho borradores web y los anexos de las pruebas PDF incluyen las entradas nu
 
 ## PDF regenerados desde el HTML
 
-Chromium produjo las ocho pruebas completas a partir del borrador HTML actualizado. Se verificó que todas empiezan por portada y perfil y contienen las tablas de supuestos y sensibilidad. Siguen pendientes 69 de las 130 referencias únicas de imagen y la revisión visual de todas las páginas. Las pruebas conservan el estado de borrador y la biblioteca publicada permanece intacta.
+Chromium produjo las ocho pruebas completas a partir del borrador HTML actualizado. Se verificó que todas empiezan por portada y perfil y contienen las tablas de supuestos y sensibilidad. Se recuperaron las 69 referencias y se regeneraron los ocho PDF con todas las imágenes disponibles. El inventario distingue los gráficos vigentes de los de ediciones anteriores. Sigue pendiente la revisión visual de todas las páginas. [Inventario de referencias](REFERENCIAS.md) Las pruebas conservan el estado de borrador y la biblioteca publicada permanece intacta.
 
 | Empresa | Páginas | Prueba |
 |---|---:|---|
