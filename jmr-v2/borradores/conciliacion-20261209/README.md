@@ -37,3 +37,5 @@ Chromium produjo las ocho pruebas completas a partir del borrador HTML actualiza
 | ZTS | 33 | [Abrir PDF](ZTS/prueba-regenerada.pdf) |
 
 Este paquete es una entrega editorial para revisión. Los PDF se generan desde el HTML candidato. El análisis JSON apunta al PDF de este paquete. Las cifras, contratos y aprobaciones de la biblioteca activa se conservan en su revisión publicada.
+
+[Revisión técnica del puente de BSX](BSX/TRATAMIENTO-BSX.md) · USD 0,36 por acción de arrendamientos operativos y USD 0,15 de opciones con entradas aún pendientes de contrastar con fuente primaria.
