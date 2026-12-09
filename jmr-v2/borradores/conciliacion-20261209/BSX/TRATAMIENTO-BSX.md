@@ -1,27 +1,17 @@
-# BSX R3 · Revisión de deuda, arrendamientos y opciones
+# BSX R3 · Arrendamientos y opciones cotejados con el 10-K
 
-Corte financiero 30-sep-2026. Cierre de referencia US$44,97 al 4-dic-2026.
+La copia archivada del Form 10-K FY2025 reproduce las notas F y K del documento SEC 0000885725-26-000010. El cotejo confirma la procedencia de las entradas del libro. Las fechas no coinciden con el corte financiero de la valoración: estas dos partidas usan datos al 31-dic-2025, el balance está al 30-sep-2026 y el cierre de mercado es del 4-dic-2026.
 
-El libro da **US$45,61** por acción y el catálogo **US$46,12**. Ambos arrojan aproximadamente USD 76.141,06 millones de valor operativo. La diferencia se localiza en el paso de valor operativo a patrimonio.
+| Partida | Form 10-K FY2025 | Tratamiento en el libro R3 |
+|---|---|---|
+| Vencimientos de arrendamientos operativos 2026–2030 y posteriores | USD 107 / 96 / 82 / 69 / 56 / 248 M, Nota F | La serie coincide. Su valor presente es USD 518,66 M al costo de deuda del modelo. |
+| Pasivo contable y gasto anual | USD 536 M de pasivo y USD 117 M de gasto, Nota F | El saldo reportado y el valor presente modelado son medidas distintas. El gasto de 117 M alimenta el ajuste al EBIT de 52,17 M. |
+| Opciones vigentes al cierre | 16,261 M, ejercicio medio US$48, vida contractual media 5,5 años, Nota K | Coinciden las tres entradas. El precio de US$106,06 corresponde a las opciones otorgadas durante 2025. |
+| Volatilidad esperada de las concesiones de 2025 | 24 %, Nota K | Se usa como aproximación. Su vigencia a diciembre de 2026 queda pendiente de verificación. |
 
-| Partida | Libro · USD millones | Catálogo · USD millones | Efecto por acción frente al catálogo |
-|---|---:|---:|---:|
-| Deuda financiera de balance, que incluye arrendamientos financieros | 11.953,00 | 11.953,00 | 0,00 |
-| Valor presente de arrendamientos operativos | 518,66 | 0,00 | −0,36 |
-| Deducción de opciones de empleados | 221,84 | 0,00 | −0,15 |
-| Acciones comunes · millones | 1.449,47 | 1.449,47 | — |
+El libro capitaliza los arrendamientos de forma coherente con su EBIT ajustado y resta el valor de las opciones al patrimonio usando acciones comunes en circulación. La nota de la celda que rotula el ejercicio medio de US$48 como dato técnico contradice la Nota K y debe corregirse. La diferencia con el catálogo de USD 0,51 por acción se explica por USD 0,36 de arrendamientos y USD 0,15 de opciones.
 
-## Arrendamientos operativos
-
-El libro agrega USD 518,66 millones de compromisos operativos descontados a la deuda financiera. También agrega USD 52,17 millones al EBIT del año base, diferencia entre el gasto de arrendamiento de USD 117 millones y la depreciación estimada de USD 64,83 millones. El EBIT base pasa de USD 3.932 millones reportados a USD 4.620,57 millones con los ajustes de arrendamientos e I+D. La capitalización es coherente dentro del libro.
-
-Conservar la deuda de balance en los históricos y registrar el valor presente de los arrendamientos operativos como ajuste separado si el motor usa la base capitalizada del libro. El expediente cita un saldo contable de USD 536 millones al 31-dic-2025. El importe de USD 518,66 millones procede de descontar compromisos y requiere verificar origen y fecha de esa serie antes de trasladarlo a producción. [Libro BSX R3](https://docs.google.com/spreadsheets/d/10-8_F6Jqn3DUymXldOpzwlRZOp8TollUTGDi-t6InlY/edit)
-
-## Opciones de empleados
-
-La hoja Option value está activa. El cálculo de Black–Scholes ajustado por dilución usa 16,261 millones de opciones, ejercicio medio de US$48, vida de 5,5 años y volatilidad de 24 %. Da USD 221,84 millones. La nota junto a Input sheet!B39 describe US$48 como una entrada técnica sin respaldo como precio reportado y afirma que el convertidor está inactivo. El selector B37 y la salida del libro contradicen esa nota. El expediente cita US$106,06 para una cohorte reciente. Eso tampoco acredita el ejercicio medio de todo el saldo vigente.
-
-Validar saldo de opciones, ejercicio medio ponderado y vida residual al corte, y documentar volatilidad y dividendo antes de recalcular el ajuste. El cero del catálogo y los USD 221,84 millones del libro son dos tratamientos observados. La evidencia disponible no acredita una deducción definitiva.
+**Criterio:** para reproducir R3, corresponde conservar ambos ajustes y documentar que se basan en el último detalle anual localizado. La deducción cero del catálogo deja fuera las opciones reportadas. El valor US$45,76 que se mostró previamente era una sensibilidad sin esa deducción y no es la corrección que resulta del 10-K.
 
 ## Comparación de las revisiones
 
@@ -31,23 +21,10 @@ Validar saldo de opciones, ejercicio medio ponderado y vida residual al corte, y
 | R2 | B17 = Sí. La misma serie de compromisos y el mismo gasto de USD 117 M permanecen en el conversor. Su valor presente es USD 520,61 M. | B37 = Sí, 16,261 M de opciones, ejercicio US$48, plazo 5,5 años y volatilidad 24 %. La nota conserva el estado anterior del convertidor. |
 | R3 | B17 = Sí. Permanecen los compromisos de 107 / 96 / 82 / 69 / 56 / 248 millones. El costo de deuda vigente lleva su valor presente a USD 518,66 M. | B37 = Sí. Permanecen las entradas de R2. El cálculo vuelve a deducir opciones en el puente. |
 
-La diferencia de USD 1,96 M en el valor presente de los arrendamientos entre R2 y R3 se debe al descuento dado que la serie de compromisos y el gasto son iguales. La activación de las opciones y la entrada de US$48 se observan por primera vez en R2 dentro de las tres revisiones examinadas. Los libros anteriores permiten rastrear el cambio de configuración. La fecha y el origen primario de las obligaciones y de las entradas de opciones siguen sin acreditarse. [Libro R1](https://docs.google.com/spreadsheets/d/1KQcfT-ijtnruN3nnT19Hhy7kBUbYST49Na0T5VgkOjs/edit) · [Libro R2](https://docs.google.com/spreadsheets/d/1pQkPwk4Uue68DT95mV6G6qg2MJdka1P8vHY5czYhunk/edit)
+La diferencia de USD 1,96 M en el valor presente de los arrendamientos entre R2 y R3 se debe al descuento dado que la serie de compromisos y el gasto son iguales. La activación de las opciones y la entrada de US$48 se observan por primera vez en R2 dentro de las tres revisiones examinadas. Los libros anteriores permiten rastrear el cambio de configuración. La copia archivada del 10-K acredita las entradas al 31-dic-2025. [Libro R1](https://docs.google.com/spreadsheets/d/1KQcfT-ijtnruN3nnT19Hhy7kBUbYST49Na0T5VgkOjs/edit) · [Libro R2](https://docs.google.com/spreadsheets/d/1pQkPwk4Uue68DT95mV6G6qg2MJdka1P8vHY5czYhunk/edit)
 
-## Impacto y alcance
+## Fuentes y alcance
 
-Si se conserva el valor operativo del libro con sus arrendamientos y se omite solo la deducción de opciones sin respaldo, el Base ilustrativo es **US$45,76** y el umbral al 35 % **US$29,74**. Es una sensibilidad del puente, sin cambio de expediente ni de valoración oficial.
-
-Se leyeron los valores efectivos y las fórmulas de Input sheet!B15:B22 y B37:B41, Operating lease converter!C28 y F31:F33, Option value!B4:B11 y Valuation output!B5 y B24:B33. Los enlaces a SEC devolvieron HTTP 403, así que queda pendiente contrastar las entradas con los documentos primarios. No se alteraron el libro, su aprobación ni la biblioteca activa. [10-K citado por el expediente](https://www.sec.gov/Archives/edgar/data/885725/000088572526000010/bsx-20251231.htm) · [10-Q citado por el expediente](https://www.sec.gov/Archives/edgar/data/885725/000088572526000070/bsx-20260930.htm)
-
-### Sensibilidad del puente con arrendamientos capitalizados
-
-Se mantiene fijo el valor operativo de cada escenario y se neutraliza únicamente la deducción de opciones del libro. Las cifras del Conservador y del Optimista se basan en las instantáneas guardadas.
-
-| Escenario | Libro R3 | Sensibilidad sin la deducción de opciones |
-|---|---:|---:|
-| Conservador | US$23,62 | US$23,77 |
-| Base | US$45,61 | US$45,76 |
-| Optimista | US$67,60 | US$67,75 |
-| Umbral del 35 % sobre el Base | US$29,64 | US$29,74 |
-
-Para cerrar el tratamiento económico se necesitan la nota de arrendamientos con su tabla de vencimientos y la tabla de opciones vigentes con ejercicio medio ponderado y vida residual. La búsqueda en la carpeta de la valoración y por nombre en Drive localizó los libros e informes JMR, pero no los reportes primarios.
+- Nota F, pp. 89–90. Maturidades de arrendamientos operativos, pasivo descontado y gasto anual. [Copia archivada del 10-K](https://github.com/yixiaol2/larridin_capstone/blob/95914063eb17019b11e8d11f64b37418ab46774c/data/raw/edgar/10k/BSX.json)
+- Nota K, pp. 100–101. Actividad de las opciones vigentes, ejercicio promedio, vida contractual y volatilidad de las concesiones. [Copia archivada del 10-K](https://github.com/yixiaol2/larridin_capstone/blob/95914063eb17019b11e8d11f64b37418ab46774c/data/raw/edgar/10k/BSX.json)
+- El acceso directo a SEC y a relaciones con inversores seguía bloqueado por la política de red. El XBRL archivado del 10-Q, acceso 0000885725-26-000070, confirma deuda corriente de USD 1.044 M y deuda de largo plazo con arrendamientos financieros de USD 10.909 M, incluido el componente etiquetado de USD 124 M de arrendamiento financiero. Reporta USD 537 M de activo por derecho de uso operativo, que no es un pasivo. El conjunto numérico carece de una tabla de maduración de arrendamientos operativos y del cuadro de opciones vigentes con ejercicio y plazo. Se conserva por tanto el último detalle anual localizado. [Hechos XBRL del 10-Q](https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000885725/0000885725-26-000070/num.tsv.gz) · [Dimensiones del 10-Q](https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000885725/0000885725-26-000070/dim.tsv.gz). Los libros y el catálogo activo no se modificaron.

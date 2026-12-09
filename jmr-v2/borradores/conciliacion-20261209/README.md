@@ -9,7 +9,7 @@ Borradores de trabajo del lote de Codex. La biblioteca consultada se generó el 
 | PYPL | PYPL-V2-LTM20260930-R4 | US$97,16 | US$97,16 | Actualizar todas las referencias a la R2/R3, en especial DCF inverso, escenario Conservador y precio. |
 | SNDK | SNDK-V2-LTM20261002-R3 | US$116,96 | US$116,96 | Revisar el margen objetivo de 30 %, los supuestos y las figuras de sensibilidad. |
 | ZTS | ZTS-V2-LTM20260930-R4 | US$85,71 | US$85,71 | Conciliar I+D a 7 años, supuestos y escenarios citados en el cuerpo. |
-| BSX | BSX-V2-LTM20260930-R3 | US$45,61 | US$46,12 | Validar el tratamiento de deuda y opciones en el expediente. El puente ya explica la diferencia de 1,12 %. |
+| BSX | BSX-V2-LTM20260930-R3 | US$45,61 | US$46,12 | El 10-K FY2025 acredita las entradas del libro. Queda por validar si existe un detalle posterior y conciliar el expediente. |
 | GOOGL | GOOGL-V2-LTM20260930-R3 | US$261,58 | US$261,82 | Revisar afirmaciones de paridad exacta y distinguir las dos fuentes en la narrativa. |
 | LULU | LULU-V2-LTM20260802-R3 | US$201,33 | US$201,35 | Distinguir las fuentes de las diferencias de centavos y revisar la lectura del Conservador. |
 
@@ -38,4 +38,4 @@ Chromium produjo las ocho pruebas completas a partir del borrador HTML actualiza
 
 Este paquete es una entrega editorial para revisión. Los PDF se generan desde el HTML candidato. El análisis JSON apunta al PDF de este paquete. Las cifras, contratos y aprobaciones de la biblioteca activa se conservan en su revisión publicada.
 
-[Revisión técnica del puente de BSX](BSX/TRATAMIENTO-BSX.md) · USD 0,36 por acción de arrendamientos operativos y USD 0,15 de opciones con entradas aún pendientes de contrastar con fuente primaria.
+[Revisión técnica del puente de BSX](BSX/TRATAMIENTO-BSX.md) · USD 0,36 por acción de arrendamientos operativos y USD 0,15 de opciones con entradas cotejadas con el 10-K FY2025; queda por verificar si existe un detalle posterior.
