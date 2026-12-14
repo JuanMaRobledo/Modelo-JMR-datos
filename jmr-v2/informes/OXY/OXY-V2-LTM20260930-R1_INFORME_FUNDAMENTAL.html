@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Occidental Petroleum Corporation (OXY) · Modelo JMR V2</title>
+<style>
+/* Diseño oficial JMR V2 · referencia inmutable MELI R10 / FIS R1. Liberation Serif + Liberation Sans. No modificar por empresa. */
+:root{--blue:#5b8baa;--navy:#1c344a;--ink:#1e2830;--pale:#a8c3d3;--sand:#c5a383;--muted:#7b868f;--wash:#f1f5f7}
+@page{size:A4;margin:16mm 15mm 16mm;@top-right{content:element(company-logo);vertical-align:middle;padding-bottom:2mm}@bottom-left{content:"Modelo JMR V2 · Occidental Petroleum Corporation · En revisión";font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}@bottom-right{content:counter(page);font:6.5pt "Liberation Sans",Arial,sans-serif;color:#555}}
+@page cover{margin:0;@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:9.7pt/1.42 "Liberation Serif",Georgia,serif}
+p{margin:0 0 7pt;orphans:3;widows:3}
+h1,h2,h3,h4{break-after:avoid}
+.cover{page:cover;break-after:page;height:297mm;min-height:297mm;background:var(--blue);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:29mm 22mm 21mm;position:relative}
+.cover .brand{font:700 10pt/1.45 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
+.cover .brand small{display:block;font:400 8pt/1.4 "Liberation Sans",Arial,sans-serif;letter-spacing:1px}
+.cover .middle h1{font:normal 39pt/1.1 "Liberation Serif",Georgia,serif;margin:0 0 17pt;border:0;padding:0;color:white}
+.cover .middle p{font:italic 17pt/1.37 "Liberation Serif",Georgia,serif;max-width:141mm;margin:0;color:white}
+.cover .bottom{border-top:.6pt solid #b9d3e1;padding-top:12pt;display:flex;justify-content:space-between;font:7.2pt "Liberation Sans",Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:white}
+.page,.chapter{break-before:page}
+.profile{counter-reset:page 1}
+.kicker,.label{font:8pt/1.3 "Liberation Sans",Arial,sans-serif;color:var(--blue);letter-spacing:1.35px;text-transform:uppercase}
+.profile>.kicker{margin-bottom:3pt}
+.profile h1{font:normal 28pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:6pt 0 18pt}
+.profile-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:10mm}
+.profile .thesis{font:italic 12.6pt/1.42 "Liberation Serif",Georgia,serif;margin:8pt 0 14pt}
+.profile p{font-size:10pt;line-height:1.43}
+.profile .right>div{border-top:.6pt solid #d4e0e6;padding:6.5pt 0}
+.profile .right>div:first-child{border-top:2pt solid var(--ink)}
+.profile .right .label{font-size:7.2pt}
+.profile .right strong{display:block;font:normal 12pt "Liberation Serif",Georgia,serif;margin-top:4pt;color:var(--ink)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;border-top:.8pt solid var(--ink);padding:10pt 4pt;margin:12pt 0 10pt}
+.metrics small{display:block;color:var(--muted);font:6.5pt "Liberation Sans",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:5pt}
+.metrics strong{font:normal 11pt "Liberation Serif",Georgia,serif}
+.stock{border-top:.5pt solid #d4dee3;padding-top:9pt;margin:0 18pt;break-inside:avoid}
+.stock img{max-width:100%;height:auto;max-height:49mm;display:block;margin:4pt auto 3pt}
+.stock figcaption,figure figcaption,.source{font:7pt/1.32 "Liberation Sans",Arial,sans-serif;color:#697984;text-align:center;margin-top:4pt}
+.legal h1,.toc-page h1{font:normal 26pt/1.18 "Liberation Serif",Georgia,serif;border-bottom:.6pt solid #ced7dc;padding-bottom:8pt;margin:0 0 12pt}
+.legal p{font:10pt/1.45 "Liberation Serif",Georgia,serif;color:var(--ink);margin:0 0 10pt}
+.legal h3{color:var(--blue);font:9pt "Liberation Sans",Arial,sans-serif;font-style:normal;letter-spacing:1.2px;text-transform:uppercase;margin:18pt 0 7pt}
+.toc{padding:0;margin:4pt 0 0;list-style:none}
+.toc li{display:flex;align-items:baseline;gap:14pt;border-bottom:.6pt solid #e1e6ea;padding:9pt 0;font:10.5pt/1.25 "Liberation Serif",Georgia,serif;break-inside:avoid}
+.toc .num{color:var(--blue);font:8pt "Liberation Sans",Arial,sans-serif;width:22pt;flex-shrink:0}
+.toc a{color:inherit;text-decoration:none}
+.chapter>.kicker{margin-bottom:9pt}
+.chapter>h1{font:normal 25pt/1.16 "Liberation Serif",Georgia,serif;border-bottom:.7pt solid #aac0cb;padding-bottom:10pt;margin:0 0 14pt}
+.chapter h2{font:italic bold 12pt "Liberation Serif",Georgia,serif;margin:14pt 0 6pt}
+.chapter h3,.chapter h4{font:italic bold 10.5pt "Liberation Serif",Georgia,serif;margin:12pt 0 5pt}
+.chapter ul,.chapter ol{padding-left:18pt;margin:7pt 0 9pt;font-size:9.7pt;line-height:1.45}
+.chapter li{margin:2.5pt 0}
+.essential{background:var(--wash);border-top:1.5pt solid var(--blue);padding:7pt 10pt 9pt;margin:0 0 13pt;break-inside:avoid}
+.essential .label,.essential .kicker{font-size:7pt}
+.essential ul{font:8pt/1.375 "Liberation Sans",Arial,sans-serif;padding-left:14pt;margin:6pt 0 0}
+.essential li{margin:3pt 0}
+.reading{background:var(--wash);border-left:2pt solid var(--blue);padding:10pt 12pt;margin:12pt 0;font-size:9.7pt;font-style:italic;break-inside:avoid}
+table{break-inside:avoid;border-collapse:collapse;width:100%;max-width:100%;margin:8pt 0;font:7.4pt/1.3 "Liberation Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
+thead{display:table-header-group}
+th{background:var(--blue);color:white;text-align:left;font-weight:bold}
+th,td{padding:3.2pt 4pt;border-bottom:.5pt solid #d8e1e6;vertical-align:top;overflow-wrap:break-word}
+tbody tr:nth-child(even){background:#f8fafb}
+td.num,th.num{text-align:right}
+tr.total{background:var(--wash);font-weight:bold}
+tr{break-inside:avoid}
+figure{margin:9.7pt 16pt;break-inside:avoid}
+.chapter img{display:block;max-width:100%;max-height:92mm;width:auto;height:auto;margin:auto;object-fit:contain}
+.scenarios{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;break-inside:avoid}
+.scenario{border-top:2pt solid var(--blue);padding-top:6pt}
+.scenario strong{font-size:18pt}
+a{color:var(--navy)}
+.company-logo-header{position:running(company-logo);text-align:right;line-height:0}
+.company-logo{max-width:28mm;max-height:8.5mm;width:auto;height:auto;object-fit:contain;vertical-align:middle}
+.jmr-vertical{break-inside:avoid;table-layout:fixed;font-size:6.2pt;line-height:1.18}
+.jmr-vertical th,.jmr-vertical td{padding:2.1pt 1.6pt}
+.jmr-vertical thead th:not(:first-child){text-align:right}
+.jmr-vertical thead th:nth-child(2){text-align:left}
+.jmr-vertical tbody th{background:transparent;color:var(--ink);font-weight:normal;text-align:left}
+.jmr-vertical tbody tr.total th{font-weight:bold}
+.jmr-vertical td:not(:first-child){white-space:nowrap;text-align:right}
+.jmr-vertical td:nth-child(2){white-space:normal;text-align:left;color:var(--muted)}
+.jmr-vertical small{display:block;font-size:5.3pt;color:#344c5d}
+.jmr-table-block{margin:11pt 0 14pt}
+.jmr-table-block > :first-child{margin-top:0}
+.jmr-table-block > :last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<div class="company-logo-header"><img class="company-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2c/OXY_LOGO.svg" alt="Occidental Petroleum"/></div>
+
+<section class="cover">
+  <div class="brand">MODELO JMR<small>Análisis fundamental · V2</small></div>
+  <div class="middle">
+    <h1>Occidental Petroleum Corporation</h1>
+    <p>Tras vender OxyChem a Berkshire Hathaway y recortar su deuda principal a la mitad, ¿justifica Occidental Petroleum el precio de un ciclo petrolero alto o exige esperar un margen de seguridad frente a la ciclicidad del crudo y sus preferentes del 8 %?</p>
+  </div>
+  <div class="bottom"><span>INFORME FUNDAMENTAL · FASE 4 · EN REVISIÓN</span><span>DICIEMBRE 2026</span></div>
+</section>
+
+<section class="page profile" id="perfil">
+  <div class="kicker">Perfil de la empresa</div>
+  <h1>Occidental Petroleum Corporation</h1>
+  <div class="profile-grid">
+    <div class="left">
+      <div class="label">Tesis</div>
+      <p class="thesis">Occidental Petroleum completó en 2026 la transformación de balance más profunda de su historia reciente —vendió OxyChem por USD 9,5 B y redujo su deuda principal a USD 9,98 B—, pero a USD 50,11 el mercado capitaliza márgenes cercanos al pico de crudo (WTI USD 86–93/bbl) y subestima el peso de USD 8,49 B en acciones preferentes de Berkshire Hathaway.</p>
+      <div class="label">La empresa</div>
+      <p>Fundada en 1920 y con sede en Houston (Texas), <strong>Occidental Petroleum Corporation (NYSE: OXY)</strong> es uno de los mayores productores independientes de petróleo y gas de Estados Unidos. Produce <strong>1.427 Mboe/d</strong> (3T26), con posición líder en la Cuenca Pérmica (812 Mboe/d, ~10 % del crudo de la cuenca), activos en Rockies (281 Mboe/d), Golfo de América (110 Mboe/d) y operaciones internacionales en Omán, EAU (Al Hosn), Qatar y Argelia (224 Mboe/d). Participa en midstream vía su inversión por método de participación en Western Midstream Partners (WES) y desarrolla captura directa de aire (STRATOS/OLCV). Tras cerrar la venta de OxyChem el 2 de enero de 2026, opera como un productor <em>upstream</em> enfocado y de bajo costo operativo.</p>
+    </div>
+    <aside class="right">
+      <div><span class="label">Valor intrínseco base</span><strong>USD 38,20</strong></div>
+      <div><span class="label">Potencial sobre el cierre</span><strong>−23,8 % (vs. USD 50,11)</strong></div>
+      <div><span class="label">Precio con margen de seguridad (35 %)</span><strong>USD 24,83</strong></div>
+      <div><span class="label">Sector</span><strong>Energía · Petróleo y Gas (E&amp;P)</strong></div>
+      <div><span class="label">Mercado · Moneda</span><strong>NYSE: OXY · USD (millones)</strong></div>
+      <div><span class="label">Revisión de valoración</span><strong>OXY · Fase 3–4 · LTM 30-sep-2026 · En revisión</strong></div>
+    </aside>
+  </div>
+  <div class="metrics">
+    <div><small>Precio (11-dic-2026)</small><strong>USD 50,11</strong></div>
+    <div><small>Rango 52 semanas</small><strong>USD 38,80 – 67,45</strong></div>
+    <div><small>Variación 5 años</small><strong>+78,7 %</strong></div>
+    <div><small>Capitalización</small><strong>USD 50.751 M</strong></div>
+  </div>
+  <figure class="stock">
+    <div class="kicker">Cotización semanal, últimos 5 años (USD)</div>
+    <img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_cotizacion_5a.png" alt="Cotización semanal OXY 5 años"/>
+    <figcaption>Cotización semanal de OXY en NYSE (13-dic-2021 a 11-dic-2026; inicio USD 28,04, cierre USD 50,11) frente al valor intrínseco Base (USD 38,20) y precio con MOS 35 % (USD 24,83). Fuente: NYSE / Yahoo Finance, oxy.com y Modelo JMR V2.</figcaption>
+  </figure>
+</section>
+
+<section class="page legal">
+  <h1>Aviso legal</h1>
+  <p>Este informe es un estudio independiente de análisis fundamental y valoración intrínseca elaborado bajo la metodología <strong>Modelo JMR V2.0</strong> (motor Damodaran Simple Ginsu). Tiene carácter estrictamente informativo y educativo; no constituye recomendación de compra, venta ni asesoría financiera personalizada. Toda decisión de inversión es responsabilidad exclusiva del lector.</p>
+  <h3>Estado de este estudio</h3>
+  <p><strong>Estado actual: CANDIDATO NO APROBADO · FASE 4 (EN REVISIÓN · pendiente de auditoría y firma expresa del propietario).</strong> El estudio se apoya en el libro oficial de Fase 3 (<code>OXY · FASE 3 VALORACIÓN DAMODARAN · CANDIDATO NO APROBADO</code>), estados financieros auditados FY2016–FY2025 (Form 10-K) y reporte trimestral 3T2026 cerrado el 30 de septiembre de 2026 (Form 10-Q, radicado en SEC EDGAR el 10 de noviembre de 2026), con precio de cierre del 11 de diciembre de 2026 (USD 50,11) y rendimiento del Tesoro de EE. UU. a 10 años del 14 de diciembre de 2026 (4,90 %).</p>
+  <h3>Cómo se elaboró</h3>
+  <p>La serie histórica de 10 ejercicios fiscales más LTM verdadero de operaciones continuas proviene directamente de SEC EDGAR (CIK 0000797468). La valoración se calculó en vivo en Google Sheets conservando intactas todas las fórmulas congeladas del motor Simple Ginsu. Se aplicó la política estricta de cero doble conteo: (1) el EBIT operativo excluye el resultado por método de participación de Western Midstream Partners (WES, USD 224 M LTM), el cual se incorpora por separado en activos no operativos (USD 2.505 M a valor en libros); (2) los arrendamientos financieros (USD 935 M) se conciliaron dentro de la deuda total (USD 11.830 M) y los operativos (USD 787 M, 1,4 % del capital) permanecen en EBIT (<code>B17 = No</code>); (3) las acciones preferentes Serie A 8 % de Berkshire Hathaway (USD 8.489,7 M nominal) se ponderan en el WACC y se deducen en el puente EV → Patrimonio Común; y (4) se confirmó I+D = 0 (<code>B16 = No</code>). Logo corporativo: Wikimedia Commons (<code>OXY_LOGO.svg</code>, OxyCommunications, CC BY-SA 4.0).</p>
+</section>
+
+<section class="page toc-page">
+  <h1>Contenido</h1>
+  <ol class="toc">
+    <li><span class="num">01</span><a href="#introduccion">Introducción</a></li>
+    <li><span class="num">02</span><a href="#negocio">Modelo de negocio</a></li>
+    <li><span class="num">03</span><a href="#calidad">Calidad del negocio</a></li>
+    <li><span class="num">04</span><a href="#direccion">Equipo directivo y gestión del capital</a></li>
+    <li><span class="num">05</span><a href="#competencia">Competitividad</a></li>
+    <li><span class="num">06</span><a href="#ciclos">Los tres ciclos: empresa, macroeconomía y mercado</a></li>
+    <li><span class="num">07</span><a href="#riesgos">Riesgos</a></li>
+    <li><span class="num">08</span><a href="#destruccion">¿Qué podría destruir a Occidental Petroleum Corporation?</a></li>
+    <li><span class="num">09</span><a href="#tesis_contraria">Los alcistas vs. los bajistas</a></li>
+    <li><span class="num">10</span><a href="#supuestos">Supuestos y escenarios</a></li>
+    <li><span class="num">11</span><a href="#valoracion">Valoración</a></li>
+    <li><span class="num">12</span><a href="#conclusiones">Conclusiones y plan de seguimiento</a></li>
+    <li><span class="num">A</span><a href="#fuentes">Anexo: fuentes, limitaciones y glosario</a></li>
+  </ol>
+</section>
+
+<section class="chapter" id="introduccion">
+  <div class="kicker">Sección 01</div>
+  <h1>Introducción</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Entre 2019 y 2026, OXY protagonizó uno de los ciclos de apalancamiento y desapalancamiento más drásticos del sector energético: compró Anadarko (2019) y CrownRock (2024), y cerró el 2 de enero de 2026 la venta de OxyChem a Berkshire Hathaway por USD 9,5 B ajustados.</li>
+    <li>Con los ingresos de OxyChem y el flujo operativo de 2026, OXY recortó su deuda principal desde USD 24,9 B (sep-2024) hasta USD 9,98 B (sep-2026), reduciendo su gasto anualizado de intereses en ~USD 585–740 M.</li>
+    <li>A USD 50,11 (cierre 11-dic-2026), la acción cotiza un 31,2 % por encima de nuestro valor intrínseco Base de USD 38,20 (MOS 35 %: USD 24,83), reflejando expectativas propias de un ciclo petrolero alto.</li>
+  </ul></div>
+  <h3>Por qué Occidental Petroleum está en un punto de inflexión en diciembre de 2026</h3>
+  <p>Pocas compañías petroleras independientes han atravesado una metamorfosis de balance y perímetro operativo tan profunda como Occidental Petroleum Corporation en los últimos siete años. Desde agosto de 2019 —cuando superó la oferta de Chevron para adquirir Anadarko Petroleum en una operación financiada con deuda masiva y USD 10.000 millones en acciones preferentes al 8 % suscritas por Berkshire Hathaway—, la narrativa de OXY estuvo dominada por la fragilidad financiera. Ese riesgo volvió a tensarse en agosto de 2024 con la adquisición de CrownRock en la Cuenca Pérmica (USD 12.000 millones), que elevó la deuda principal a USD 24.900 millones.</p>
+  <p>El capítulo del sobreapalancamiento se cerró formalmente el <strong>2 de enero de 2026</strong>, al completarse la venta de <strong>OxyChem</strong> a Berkshire Hathaway por USD 9.700 millones en efectivo (USD 9.470 millones tras ajustes de capital de trabajo), generando una ganancia neta de impuestos de USD 3.099 millones en 9M26 y pagos fiscales relacionados por USD 1.200 millones. Occidental destinó la mayor parte del neto de caja —junto con la fuerte generación operativa del año— a retirar USD 10.400 millones de principal en nueve meses, logrando con anticipación su meta de USD 10.000 millones (USD 9.983 millones al 30-sep-2026) y fijando un nuevo objetivo de USD 6.000 millones.</p>
+  <div class="jmr-table-block"><h3>Cronología corporativa y financiera reciente (2019 – 2026)</h3>
+  <table><thead><tr><th>Fecha</th><th>Hito corporativo / financiero</th><th>Impacto económico en OXY</th></tr></thead><tbody>
+    <tr><td>Ago 2019</td><td>Adquisición de Anadarko Petroleum</td><td>Activos saltan a USD 109,3 B; deuda total a USD 40,4 B; emisión de USD 10 B en preferentes al 8 % y 83,9 M warrants a Berkshire Hathaway.</td></tr>
+    <tr><td>FY 2020</td><td>Choque pandémico del crudo</td><td>Deterioros masivos llevan el EBIT a −USD 14.651 M (−82,3 %); recorte de dividendo común y dilución accionaria.</td></tr>
+    <tr><td>FY 2022</td><td>Boom energético global (WTI ~USD 94)</td><td>Ingresos récord de USD 36.634 M, EBIT USD 14.354 M (39,2 %) y FCF USD 12.313 M; Berkshire supera el 20 % de acciones comunes.</td></tr>
+    <tr><td>Ago 2024</td><td>Compra de CrownRock (Midland Basin)</td><td>Refuerza escala Tier-1 en el Pérmico, pero eleva la deuda principal de nuevo hasta USD 24,9 B.</td></tr>
+    <tr><td>Ene 2026</td><td>Venta de OxyChem a Berkshire Hathaway</td><td>Precio ajustado USD 9,47 B en efectivo; ganancia neta USD 3,1 B (discontinuadas); OXY retiene USD 1,66 B en pasivos ambientales legados.</td></tr>
+    <tr><td>Jun 2026</td><td>Relevo en la dirección ejecutiva</td><td>Richard Jackson sucede a Vicki Hollub como CEO el 1 de junio de 2026; enfoque en disciplina de capital y meta de +USD 4 B FCF a 2030.</td></tr>
+    <tr><td>Nov–Dic 2026</td><td>Resultados 3T26 y ajuste del crudo</td><td>Deuda principal baja a USD 9,98 B; WTI promedia USD 85,8/bbl en 3T26 (vs. USD 92,8 en 2T26); OXY retrocede de USD 67,45 a USD 50,11.</td></tr>
+  </tbody></table></div>
+  <h3>La pregunta de inversión</h3>
+  <p>A <strong>USD 50,11 por acción</strong> (capitalización bursátil de USD 50.751 millones; valor empresa ajustado con preferentes cercano a USD 65.300 millones), OXY ya no enfrenta problemas de liquidez ni de refinanciación. La pregunta decisiva que responde este estudio es precisa: <strong>¿puede Occidental Petroleum sostener márgenes EBIT por encima del 27 % a lo largo de la próxima década para justificar su precio actual, o la normalización inevitable del crudo hacia mitad de ciclo (margen EBIT 23 %) y la carga de USD 8.489,7 M en preferentes al 8 % sitúan su valor intrínseco en USD 38,20 y obligan a esperar un margen de seguridad?</strong></p>
+  <aside class="reading"><strong>Nuestra lectura.</strong> La venta de OxyChem resolvió el riesgo de balance, pero dejó a OXY más expuesta que nunca al ciclo puro del crudo. Comprar una petrolera tras dos trimestres de WTI en USD 86–93/bbl sin margen de seguridad contradice la disciplina básica del análisis fundamental.</aside>
+</section>
+
+<section class="chapter" id="negocio">
+  <div class="kicker">Sección 02</div>
+  <h1>Modelo de negocio</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Tras desinvertir OxyChem, OXY es un productor E&amp;P enfocado: el 93 % de sus ingresos continuos (USD 18.716 M en 9M26 antes de eliminaciones) proviene de Petróleo y Gas (87 % crudo, 10 % NGL, 3 % gas).</li>
+    <li>La Cuenca Pérmica aporta 812 Mboe/d (56,9 % de los 1.427 Mboe/d totales y ~10 % del crudo de la cuenca), complementada por Rockies, Golfo de América y Medio Oriente/África (19,3 % de ingresos).</li>
+    <li>Midstream &amp; Marketing optimiza diferenciales logísticos, posee la participación en Western Midstream (WES, USD 2.505 M en libros) y desarrolla captura directa de aire (STRATOS, USD 1,4 B en obra).</li>
+  </ul></div>
+  <h3>Arquitectura operativa tras la salida de OxyChem</h3>
+  <p>Históricamente, Occidental Petroleum se diferenciaba de los productores independientes estadounidenses por su modelo semi-integrado que combinaba <em>upstream</em> con petroquímica básica (cloro-álcali y PVC en OxyChem). Con la venta definitiva de OxyChem en enero de 2026, el negocio queda estructurado en dos segmentos reportables: <strong>Oil &amp; Gas</strong> (exploración y producción de hidrocarburos) y <strong>Midstream &amp; Marketing</strong> (comercialización, transporte, participación en WES y la unidad de bajas emisiones Oxy Low Carbon Ventures — OLCV).</p>
+  <div class="jmr-table-block"><h3>Desglose de ingresos por segmento, producto y geografía (9M 2026 vs. 9M 2025)</h3>
+  <table><thead><tr><th>Segmento / línea (10-Q 3T26 Nota 10)</th><th class="num">9M 2026 (USD M)</th><th class="num">% Bruto</th><th class="num">9M 2025 (USD M)</th><th class="num">Var. YoY</th><th class="num">3T 2026 (USD M)</th></tr></thead><tbody>
+    <tr><td>Oil &amp; Gas — Petróleo crudo</td><td class="num">16.323</td><td class="num">81,1 %</td><td class="num">13.110</td><td class="num">+24,5 %</td><td class="num">5.511</td></tr>
+    <tr><td>Oil &amp; Gas — Líquidos de gas natural (NGL)</td><td class="num">1.912</td><td class="num">9,5 %</td><td class="num">1.774</td><td class="num">+7,8 %</td><td class="num">713</td></tr>
+    <tr><td>Oil &amp; Gas — Gas natural y otros</td><td class="num">481</td><td class="num">2,4 %</td><td class="num">1.212</td><td class="num">−60,3 %</td><td class="num">401</td></tr>
+    <tr class="total"><td>Subtotal Oil &amp; Gas</td><td class="num">18.716</td><td class="num">93,0 %</td><td class="num">16.096</td><td class="num">+16,3 %</td><td class="num">6.625</td></tr>
+    <tr><td>Midstream &amp; Marketing</td><td class="num">1.403</td><td class="num">7,0 %</td><td class="num">901</td><td class="num">+55,7 %</td><td class="num">587</td></tr>
+    <tr><td>Eliminaciones intersegmento</td><td class="num">−418</td><td class="num">—</td><td class="num">−443</td><td class="num">—</td><td class="num">−133</td></tr>
+    <tr class="total"><td>Ingresos consolidados (contratos)</td><td class="num">19.701</td><td class="num">100,0 %</td><td class="num">16.554</td><td class="num">+19,0 %</td><td class="num">7.079</td></tr>
+  </tbody></table></div>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_segmentos_geo.png" alt="Segmentos y geografía OXY 9M26"/><figcaption>Figura 1. Composición de ingresos por línea de producto en 9M 2026 (izquierda) y mezcla geográfica utilizada en la prima de riesgo país del WACC (derecha; fuente: 10-Q 3T2026 Nota 10).</figcaption></figure>
+  <h3>Cuatro polos productivos, WES y la apuesta de carbono (STRATOS)</h3>
+  <p>En volumen físico (3T26: <strong>1.427 Mboe/d</strong>), la base de activos de OXY se ancla en: (1) <strong>Cuenca Pérmica</strong> (812 Mboe/d, +1,5 % YoY), donde opera ~14 taladros netos y destina ~USD 3,1 B de CAPEX anual para conectar 485–515 pozos; (2) <strong>Rockies y otros activos EE. UU.</strong> (281 Mboe/d, ~USD 0,8 B CAPEX); (3) <strong>Golfo de América</strong> (110 Mboe/d, afectado en sep-2026 por una restricción en un gasoducto de terceros sin fecha pública de normalización); y (4) <strong>Internacional</strong> (224 Mboe/d en Omán, el proyecto de gas ácido Al Hosn en EAU, Qatar y Argelia), que aporta flujos estables bajo contratos de producción compartida.</p>
+  <p>En <strong>Midstream &amp; Marketing</strong>, los resultados son altamente sensibles al diferencial de gas Waha–Golfo (ganancia pre-impuestos de USD 1.340 M en 2T26 frente a solo USD 55 M en 3T26 al comprimirse el spread). La participación en <strong>Western Midstream Partners (NYSE: WES)</strong> y 40,3 % en NET Power figura en balance en <strong>USD 2.505 M</strong> (aporte de USD 403 M en 9M26). Por último, en <strong>OLCV</strong>, la planta de captura directa de aire <strong>STRATOS</strong> (joint venture con BlackRock, que ya desembolsó su compromiso de USD 550 M) suma USD 1.400 M en construcción en curso al 30-sep-2026; aunque el 10-K FY2025 esperaba arranque en 2026, el 10-Q 3T2026 ya no fija fecha comercial.</p>
+  <aside class="reading"><strong>Nuestra lectura.</strong> La economía de OXY es hoy extraordinariamente transparente: cuatro quintas partes de sus ventas provienen de crudo estadounidense, concentrado en el Pérmico. Eso maximiza el apalancamiento operativo cuando el WTI supera USD 80/bbl, pero elimina el amortiguador contracíclico que antes daba OxyChem.</aside>
+</section>
+
+<section class="chapter" id="calidad">
+  <div class="kicker">Sección 03</div>
+  <h1>Calidad del negocio</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>La eficiencia operativa en el Pérmico mejoró sustancialmente (−28 % en costo de pozo 2023–2025 y −7 % adicional en 2026), impulsando un FCF LTM de USD 6.640 M (26,6 % de las ventas).</li>
+    <li>Sin embargo, la serie de 10 FY + LTM confirma alta ciclicidad e intensidad de capital: el ROIC saltó del 5,5 % en FY2025 al 11,4 % en LTM 3T26 por el repunte del WTI, con rotación de capital estructuralmente baja (0,49×).</li>
+    <li>El desapalancamiento transformó la salud financiera: Deuda neta / EBITDA cayó desde 5,45× (2019) y 2,17× (2024) hasta 0,54× en LTM 3T26, con cobertura de intereses de 9,1×.</li>
+  </ul></div>
+  <p>Analizar la calidad intrínseca de un productor de hidrocarburos a lo largo de una década completa (FY2016–FY2025 + LTM 3T26) evita el sesgo de recencia. En el LTM cerrado al 30-sep-2026, Occidental Petroleum generó <strong>USD 24.974 M</strong> de ventas continuas, <strong>USD 7.732 M</strong> de EBIT operativo ex-WES (margen <strong>31,0 %</strong>), <strong>USD 11.858 M</strong> de flujo operativo y <strong>USD 6.640 M</strong> de flujo libre. Esas métricas lucen sobresalientes, pero corresponden a dos trimestres con crudo WTI entre USD 85,8 y USD 92,8/bbl. Apenas un año antes, en FY2025 (WTI ~USD 65–70/bbl), el margen EBIT fue de 19,1 % y el ROIC apenas alcanzó 5,5 %, por debajo del costo de capital.</p>
+  <div class="jmr-table-block"><h3>Síntesis de tendencias (promedios 3A y 5A sobre FY cerrados vs. LTM)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Promedios calculados exclusivamente sobre ejercicios fiscales cerrados (3A: FY2023–FY2025; 5A: FY2021–FY2025), contrastados frente a LTM 3T26.</p>
+<table>
+<thead><tr><th>Indicador clave</th><th>Unidad</th><th class="num">Prom. 5A (FY21–25)</th><th class="num">Prom. 3A (FY23–25)</th><th class="num">FY2025</th><th class="num">LTM 3T26</th></tr></thead>
+<tbody>
+<tr><td>Ingresos promedio</td><td>USD M</td><td class="num">27.833</td><td class="num">25.525</td><td class="num">21.593</td><td class="num">24.974</td></tr>
+<tr><td>Margen EBITDA</td><td>%</td><td class="num">51,2 %</td><td class="num">49,1 %</td><td class="num">54,0 %</td><td class="num">59,2 %</td></tr>
+<tr><td>Margen EBIT (ex-WES)</td><td>%</td><td class="num">23,5 %</td><td class="num">20,2 %</td><td class="num">19,1 %</td><td class="num">31,0 %</td></tr>
+<tr><td>Margen neto (op. continuas)</td><td>%</td><td class="num">16,9 %</td><td class="num">12,4 %</td><td class="num">9,8 %</td><td class="num">21,3 %</td></tr>
+<tr><td>Margen FCF</td><td>%</td><td class="num">23,9 %</td><td class="num">19,0 %</td><td class="num">19,0 %</td><td class="num">26,6 %</td></tr>
+<tr><td>ROIC (NOPAT / Capital inv.)</td><td>%</td><td class="num">10,3 %</td><td class="num">7,3 %</td><td class="num">5,5 %</td><td class="num">11,4 %</td></tr>
+<tr><td>CAPEX / Ingresos</td><td>%</td><td class="num">20,3 %</td><td class="num">26,1 %</td><td class="num">29,8 %</td><td class="num">20,9 %</td></tr>
+<tr><td>Deuda neta / EBITDA</td><td>×</td><td class="num">1,70×</td><td class="num">1,80×</td><td class="num">1,75×</td><td class="num">0,54×</td></tr>
+</tbody></table></div>
+  <div class="jmr-table-block"><h3>Estado de resultados completo (FY2016 – LTM 3T26)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Cifras en USD millones; % vertical sobre ingresos en texto menor. Incluye crecimiento (%) y márgenes bruto, EBITDA, EBIT y neto (op. continuas) conforme a la regla permanente JMR V2.</p>
+<table class="jmr-vertical">
+<thead><tr><th style="width:23%">Concepto</th><th style="width:6%">Unid.</th><th class="num">2016</th><th class="num">2017</th><th class="num">2018</th><th class="num">2019</th><th class="num">2020</th><th class="num">2021</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">LTM</th></tr></thead>
+<tbody><tr class="total"><th>Ingresos (ventas netas)</th><td>USD M</td><td class="num">10.090<small>100,0%</small></td><td class="num">12.508<small>100,0%</small></td><td class="num">15.560<small>100,0%</small></td><td class="num">20.393<small>100,0%</small></td><td class="num">17.809<small>100,0%</small></td><td class="num">25.956<small>100,0%</small></td><td class="num">36.634<small>100,0%</small></td><td class="num">28.257<small>100,0%</small></td><td class="num">26.725<small>100,0%</small></td><td class="num">21.593<small>100,0%</small></td><td class="num">24.974<small>100,0%</small></td></tr><tr><th>Crecimiento de ingresos</th><td>%</td><td class="num">N/D</td><td class="num">+24,0 %</td><td class="num">+24,4 %</td><td class="num">+31,1 %</td><td class="num">-12,7 %</td><td class="num">+45,7 %</td><td class="num">+41,1 %</td><td class="num">-22,9 %</td><td class="num">-5,4 %</td><td class="num">-19,2 %</td><td class="num">+15,7 %</td></tr><tr><th>Costo de ventas / prod. directa</th><td>USD M</td><td class="num">N/D</td><td class="num">2.938<small>23,5%</small></td><td class="num">2.833<small>18,2%</small></td><td class="num">2.791<small>13,7%</small></td><td class="num">2.408<small>13,5%</small></td><td class="num">2.772<small>10,7%</small></td><td class="num">3.273<small>8,9%</small></td><td class="num">3.116<small>11,0%</small></td><td class="num">3.121<small>11,7%</small></td><td class="num">4.681<small>21,7%</small></td><td class="num">4.582<small>18,3%</small></td></tr><tr><th>Utilidad bruta</th><td>USD M</td><td class="num">N/D</td><td class="num">9.570<small>76,5%</small></td><td class="num">12.727<small>81,8%</small></td><td class="num">17.602<small>86,3%</small></td><td class="num">15.401<small>86,5%</small></td><td class="num">23.184<small>89,3%</small></td><td class="num">33.361<small>91,1%</small></td><td class="num">25.141<small>89,0%</small></td><td class="num">23.604<small>88,3%</small></td><td class="num">16.912<small>78,3%</small></td><td class="num">20.392<small>81,7%</small></td></tr><tr><th>Margen bruto</th><td>%</td><td class="num">N/D</td><td class="num">76,5 %</td><td class="num">81,8 %</td><td class="num">86,3 %</td><td class="num">86,5 %</td><td class="num">89,3 %</td><td class="num">91,1 %</td><td class="num">89,0 %</td><td class="num">88,3 %</td><td class="num">78,3 %</td><td class="num">81,7 %</td></tr><tr><th>Depreciación, agotamiento y amort. (DD&A)</th><td>USD M</td><td class="num">4.268<small>42,3%</small></td><td class="num">4.002<small>32,0%</small></td><td class="num">3.977<small>25,6%</small></td><td class="num">5.981<small>29,3%</small></td><td class="num">8.097<small>45,5%</small></td><td class="num">8.447<small>32,5%</small></td><td class="num">6.926<small>18,9%</small></td><td class="num">6.865<small>24,3%</small></td><td class="num">7.371<small>27,6%</small></td><td class="num">7.533<small>34,9%</small></td><td class="num">7.043<small>28,2%</small></td></tr><tr><th>EBITDA operativo (EBIT + DD&A)</th><td>USD M</td><td class="num">2.715<small>26,9%</small></td><td class="num">5.318<small>42,5%</small></td><td class="num">9.643<small>62,0%</small></td><td class="num">6.860<small>33,6%</small></td><td class="num">-6.554<small>-36,8%</small></td><td class="num">13.135<small>50,6%</small></td><td class="num">21.280<small>58,1%</small></td><td class="num">13.813<small>48,9%</small></td><td class="num">11.857<small>44,4%</small></td><td class="num">11.664<small>54,0%</small></td><td class="num">14.775<small>59,2%</small></td></tr><tr><th>Margen EBITDA</th><td>%</td><td class="num">26,9 %</td><td class="num">42,5 %</td><td class="num">62,0 %</td><td class="num">33,6 %</td><td class="num">-36,8 %</td><td class="num">50,6 %</td><td class="num">58,1 %</td><td class="num">48,9 %</td><td class="num">44,4 %</td><td class="num">54,0 %</td><td class="num">59,2 %</td></tr><tr class="total"><th>EBIT operativo (ex-equity income WES)</th><td>USD M</td><td class="num">-1.553<small>-15,4%</small></td><td class="num">1.316<small>10,5%</small></td><td class="num">5.666<small>36,4%</small></td><td class="num">879<small>4,3%</small></td><td class="num">-14.651<small>-82,3%</small></td><td class="num">4.688<small>18,1%</small></td><td class="num">14.354<small>39,2%</small></td><td class="num">6.948<small>24,6%</small></td><td class="num">4.486<small>16,8%</small></td><td class="num">4.131<small>19,1%</small></td><td class="num">7.732<small>31,0%</small></td></tr><tr><th>Margen EBIT</th><td>%</td><td class="num">-15,4 %</td><td class="num">10,5 %</td><td class="num">36,4 %</td><td class="num">4,3 %</td><td class="num">-82,3 %</td><td class="num">18,1 %</td><td class="num">39,2 %</td><td class="num">24,6 %</td><td class="num">16,8 %</td><td class="num">19,1 %</td><td class="num">31,0 %</td></tr><tr><th>Gastos por intereses y deuda, neto</th><td>USD M</td><td class="num">292<small>2,9%</small></td><td class="num">345<small>2,8%</small></td><td class="num">389<small>2,5%</small></td><td class="num">1.066<small>5,2%</small></td><td class="num">1.424<small>8,0%</small></td><td class="num">1.614<small>6,2%</small></td><td class="num">1.030<small>2,8%</small></td><td class="num">945<small>3,3%</small></td><td class="num">1.175<small>4,4%</small></td><td class="num">1.079<small>5,0%</small></td><td class="num">850<small>3,4%</small></td></tr><tr><th>Ingresos no operativos / afiliadas (WES)</th><td>USD M</td><td class="num">181<small>1,8%</small></td><td class="num">357<small>2,9%</small></td><td class="num">331<small>2,1%</small></td><td class="num">373<small>1,8%</small></td><td class="num">370<small>2,1%</small></td><td class="num">631<small>2,4%</small></td><td class="num">793<small>2,2%</small></td><td class="num">426<small>1,5%</small></td><td class="num">759<small>2,8%</small></td><td class="num">76<small>0,4%</small></td><td class="num">224<small>0,9%</small></td></tr><tr><th>Utilidad antes de impuestos (continuas)</th><td>USD M</td><td class="num">-1.664<small>-16,5%</small></td><td class="num">1.328<small>10,6%</small></td><td class="num">5.608<small>36,0%</small></td><td class="num">186<small>0,9%</small></td><td class="num">-15.705<small>-88,2%</small></td><td class="num">3.705<small>14,3%</small></td><td class="num">14.117<small>38,5%</small></td><td class="num">6.429<small>22,8%</small></td><td class="num">4.070<small>15,2%</small></td><td class="num">3.128<small>14,5%</small></td><td class="num">7.106<small>28,5%</small></td></tr><tr><th>Impuesto sobre la renta (continuas)</th><td>USD M</td><td class="num">-662<small>-6,6%</small></td><td class="num">17<small>0,1%</small></td><td class="num">1.477<small>9,5%</small></td><td class="num">693<small>3,4%</small></td><td class="num">-2.172<small>-12,2%</small></td><td class="num">915<small>3,5%</small></td><td class="num">813<small>2,2%</small></td><td class="num">1.733<small>6,1%</small></td><td class="num">1.174<small>4,4%</small></td><td class="num">1.021<small>4,7%</small></td><td class="num">1.796<small>7,2%</small></td></tr><tr class="total"><th>Utilidad neta (operaciones continuas)</th><td>USD M</td><td class="num">-1.002<small>-9,9%</small></td><td class="num">1.311<small>10,5%</small></td><td class="num">4.131<small>26,5%</small></td><td class="num">-507<small>-2,5%</small></td><td class="num">-13.533<small>-76,0%</small></td><td class="num">2.790<small>10,7%</small></td><td class="num">13.304<small>36,3%</small></td><td class="num">4.696<small>16,6%</small></td><td class="num">2.896<small>10,8%</small></td><td class="num">2.107<small>9,8%</small></td><td class="num">5.310<small>21,3%</small></td></tr><tr><th>Margen neto (op. continuas)</th><td>%</td><td class="num">-9,9 %</td><td class="num">10,5 %</td><td class="num">26,5 %</td><td class="num">-2,5 %</td><td class="num">-76,0 %</td><td class="num">10,7 %</td><td class="num">36,3 %</td><td class="num">16,6 %</td><td class="num">10,8 %</td><td class="num">9,8 %</td><td class="num">21,3 %</td></tr></tbody>
+</table></div>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_10y_ventas_margenes.png" alt="Ingresos y márgenes OXY 10 años"/><figcaption>Figura 2. Escala de ingresos y evolución de márgenes EBIT y neto de operaciones continuas durante 10 FY + LTM. Fuente: SEC EDGAR y libro Fase 3.</figcaption></figure>
+  <div class="jmr-table-block"><h3>Balance general completo (FY2016 – LTM 3T26)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Cifras en USD millones; % vertical sobre activos totales en texto menor. En LTM, Minoritarios agrupa NCI ($639 M) + Preferentes Berkshire ($8.489,7 M) para el puente EV.</p>
+<table class="jmr-vertical">
+<thead><tr><th style="width:23%">Concepto</th><th style="width:6%">Unid.</th><th class="num">2016</th><th class="num">2017</th><th class="num">2018</th><th class="num">2019</th><th class="num">2020</th><th class="num">2021</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">LTM</th></tr></thead>
+<tbody><tr><th>Caja y equivalentes</th><td>USD M</td><td class="num">2.233<small>5,2%</small></td><td class="num">1.672<small>4,0%</small></td><td class="num">3.033<small>6,9%</small></td><td class="num">3.032<small>2,8%</small></td><td class="num">2.008<small>2,5%</small></td><td class="num">2.764<small>3,7%</small></td><td class="num">984<small>1,4%</small></td><td class="num">1.426<small>1,9%</small></td><td class="num">2.132<small>2,5%</small></td><td class="num">1.968<small>2,3%</small></td><td class="num">3.884<small>4,9%</small></td></tr><tr><th>Inventarios</th><td>USD M</td><td class="num">866<small>2,0%</small></td><td class="num">1.246<small>3,0%</small></td><td class="num">1.260<small>2,9%</small></td><td class="num">1.447<small>1,3%</small></td><td class="num">1.898<small>2,4%</small></td><td class="num">1.846<small>2,5%</small></td><td class="num">2.059<small>2,8%</small></td><td class="num">2.022<small>2,7%</small></td><td class="num">2.095<small>2,5%</small></td><td class="num">1.823<small>2,2%</small></td><td class="num">2.040<small>2,6%</small></td></tr><tr><th>Activos corrientes</th><td>USD M</td><td class="num">8.428<small>19,6%</small></td><td class="num">8.270<small>19,7%</small></td><td class="num">9.932<small>22,6%</small></td><td class="num">18.681<small>17,1%</small></td><td class="num">8.819<small>11,0%</small></td><td class="num">10.211<small>13,6%</small></td><td class="num">8.886<small>12,2%</small></td><td class="num">8.375<small>11,3%</small></td><td class="num">9.070<small>10,6%</small></td><td class="num">8.827<small>10,5%</small></td><td class="num">11.005<small>13,8%</small></td></tr><tr><th>Inversiones en afiliadas (WES / JVs)</th><td>USD M</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">2.475<small>2,9%</small></td><td class="num">2.505<small>3,1%</small></td></tr><tr class="total"><th>Activos totales</th><td>USD M</td><td class="num">43.109<small>100,0%</small></td><td class="num">42.026<small>100,0%</small></td><td class="num">43.854<small>100,0%</small></td><td class="num">109.330<small>100,0%</small></td><td class="num">80.064<small>100,0%</small></td><td class="num">75.036<small>100,0%</small></td><td class="num">72.609<small>100,0%</small></td><td class="num">74.008<small>100,0%</small></td><td class="num">85.445<small>100,0%</small></td><td class="num">84.186<small>100,0%</small></td><td class="num">79.804<small>100,0%</small></td></tr><tr><th>Pasivos corrientes</th><td>USD M</td><td class="num">6.362<small>14,8%</small></td><td class="num">7.400<small>17,6%</small></td><td class="num">7.412<small>16,9%</small></td><td class="num">14.949<small>13,7%</small></td><td class="num">8.223<small>10,3%</small></td><td class="num">8.324<small>11,1%</small></td><td class="num">7.757<small>10,7%</small></td><td class="num">9.148<small>12,4%</small></td><td class="num">9.521<small>11,1%</small></td><td class="num">9.428<small>11,2%</small></td><td class="num">7.947<small>10,0%</small></td></tr><tr><th>Deuda financiera (neta en libros)</th><td>USD M</td><td class="num">9.819<small>22,8%</small></td><td class="num">9.828<small>23,4%</small></td><td class="num">10.317<small>23,5%</small></td><td class="num">38.588<small>35,3%</small></td><td class="num">36.185<small>45,2%</small></td><td class="num">29.617<small>39,5%</small></td><td class="num">19.835<small>27,3%</small></td><td class="num">19.738<small>26,7%</small></td><td class="num">26.116<small>30,6%</small></td><td class="num">21.397<small>25,4%</small></td><td class="num">10.895<small>13,7%</small></td></tr><tr><th>Arrendamientos financieros</th><td>USD M</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">1.821<small>1,7%</small></td><td class="num">1.472<small>1,8%</small></td><td class="num">1.360<small>1,8%</small></td><td class="num">1.619<small>2,2%</small></td><td class="num">1.910<small>2,6%</small></td><td class="num">1.781<small>2,1%</small></td><td class="num">999<small>1,2%</small></td><td class="num">935<small>1,2%</small></td></tr><tr><th>Pasivos totales</th><td>USD M</td><td class="num">21.612<small>50,1%</small></td><td class="num">21.454<small>51,0%</small></td><td class="num">22.524<small>51,4%</small></td><td class="num">75.098<small>68,7%</small></td><td class="num">61.491<small>76,8%</small></td><td class="num">54.709<small>72,9%</small></td><td class="num">42.524<small>58,6%</small></td><td class="num">43.659<small>59,0%</small></td><td class="num">50.965<small>59,6%</small></td><td class="num">47.588<small>56,5%</small></td><td class="num">36.000<small>45,1%</small></td></tr><tr class="total"><th>Patrimonio total (incl. pref. y NCI)</th><td>USD M</td><td class="num">21.497<small>49,9%</small></td><td class="num">20.572<small>49,0%</small></td><td class="num">21.330<small>48,6%</small></td><td class="num">34.232<small>31,3%</small></td><td class="num">18.573<small>23,2%</small></td><td class="num">20.327<small>27,1%</small></td><td class="num">30.085<small>41,4%</small></td><td class="num">30.349<small>41,0%</small></td><td class="num">34.480<small>40,4%</small></td><td class="num">36.598<small>43,5%</small></td><td class="num">43.804<small>54,9%</small></td></tr><tr><th>Minoritarios (+ pref. Berkshire LTM)</th><td>USD M</td><td class="num">N/D</td><td class="num">0<small>0,0%</small></td><td class="num">0<small>0,0%</small></td><td class="num">0<small>0,0%</small></td><td class="num">0<small>0,0%</small></td><td class="num">0<small>0,0%</small></td><td class="num">0<small>0,0%</small></td><td class="num">99<small>0,1%</small></td><td class="num">321<small>0,4%</small></td><td class="num">564<small>0,7%</small></td><td class="num">9.129<small>11,4%</small></td></tr><tr><th>Capital invertido operativo</th><td>USD M</td><td class="num">29.083<small>67,5%</small></td><td class="num">28.728<small>68,4%</small></td><td class="num">28.614<small>65,2%</small></td><td class="num">69.788<small>63,8%</small></td><td class="num">52.750<small>65,9%</small></td><td class="num">47.180<small>62,9%</small></td><td class="num">48.936<small>67,4%</small></td><td class="num">48.661<small>65,8%</small></td><td class="num">58.464<small>68,4%</small></td><td class="num">56.027<small>66,6%</small></td><td class="num">50.815<small>63,7%</small></td></tr></tbody>
+</table></div>
+  <div class="jmr-table-block"><h3>Estado de flujos de efectivo completo (FY2016 – LTM 3T26)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Cifras en USD millones; % vertical sobre ingresos en texto menor. FCF = CFO − CAPEX (CAPEX con signo positivo).</p>
+<table class="jmr-vertical">
+<thead><tr><th style="width:23%">Concepto</th><th style="width:6%">Unid.</th><th class="num">2016</th><th class="num">2017</th><th class="num">2018</th><th class="num">2019</th><th class="num">2020</th><th class="num">2021</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">LTM</th></tr></thead>
+<tbody><tr class="total"><th>Flujo de caja operativo (CFO)</th><td>USD M</td><td class="num">3.383<small>33,5%</small></td><td class="num">4.996<small>39,9%</small></td><td class="num">7.669<small>49,3%</small></td><td class="num">7.375<small>36,2%</small></td><td class="num">3.955<small>22,2%</small></td><td class="num">10.434<small>40,2%</small></td><td class="num">16.810<small>45,9%</small></td><td class="num">12.308<small>43,6%</small></td><td class="num">11.439<small>42,8%</small></td><td class="num">10.532<small>48,8%</small></td><td class="num">11.858<small>47,5%</small></td></tr><tr><th>Inversión en capital (CAPEX)</th><td>USD M</td><td class="num">2.717<small>26,9%</small></td><td class="num">3.599<small>28,8%</small></td><td class="num">4.975<small>32,0%</small></td><td class="num">6.355<small>31,2%</small></td><td class="num">2.535<small>14,2%</small></td><td class="num">2.870<small>11,1%</small></td><td class="num">4.497<small>12,3%</small></td><td class="num">6.270<small>22,2%</small></td><td class="num">7.018<small>26,3%</small></td><td class="num">6.427<small>29,8%</small></td><td class="num">5.218<small>20,9%</small></td></tr><tr class="total"><th>Flujo de caja libre (FCF = CFO − CAPEX)</th><td>USD M</td><td class="num">666<small>6,6%</small></td><td class="num">1.397<small>11,2%</small></td><td class="num">2.694<small>17,3%</small></td><td class="num">1.020<small>5,0%</small></td><td class="num">1.420<small>8,0%</small></td><td class="num">7.564<small>29,1%</small></td><td class="num">12.313<small>33,6%</small></td><td class="num">6.038<small>21,4%</small></td><td class="num">4.421<small>16,5%</small></td><td class="num">4.105<small>19,0%</small></td><td class="num">6.640<small>26,6%</small></td></tr><tr><th>Margen FCF (% ingresos)</th><td>%</td><td class="num">6,6 %</td><td class="num">11,2 %</td><td class="num">17,3 %</td><td class="num">5,0 %</td><td class="num">8,0 %</td><td class="num">29,1 %</td><td class="num">33,6 %</td><td class="num">21,4 %</td><td class="num">16,5 %</td><td class="num">19,0 %</td><td class="num">26,6 %</td></tr><tr><th>Cambio en capital de trabajo</th><td>USD M</td><td class="num">406<small>4,0%</small></td><td class="num">425<small>3,4%</small></td><td class="num">559<small>3,6%</small></td><td class="num">-1.012<small>-5,0%</small></td><td class="num">1.300<small>7,3%</small></td><td class="num">1.426<small>5,5%</small></td><td class="num">1.140<small>3,1%</small></td><td class="num">-435<small>-1,5%</small></td><td class="num">840<small>3,1%</small></td><td class="num">700<small>3,2%</small></td><td class="num">1.436<small>5,7%</small></td></tr><tr><th>Flujo de financiación (neto)</th><td>USD M</td><td class="num">391<small>3,9%</small></td><td class="num">-2.343<small>-18,7%</small></td><td class="num">-3.102<small>-19,9%</small></td><td class="num">22.193<small>108,8%</small></td><td class="num">-4.516<small>-25,4%</small></td><td class="num">-8.572<small>-33,0%</small></td><td class="num">-13.715<small>-37,4%</small></td><td class="num">-4.890<small>-17,3%</small></td><td class="num">3.844<small>14,4%</small></td><td class="num">-4.844<small>-22,4%</small></td><td class="num">-12.818<small>-51,3%</small></td></tr><tr><th>Dividendos comunes y recompras</th><td>USD M</td><td class="num">2.331<small>23,1%</small></td><td class="num">2.371<small>19,0%</small></td><td class="num">3.622<small>23,3%</small></td><td class="num">2.861<small>14,0%</small></td><td class="num">1.857<small>10,4%</small></td><td class="num">847<small>3,3%</small></td><td class="num">4.283<small>11,7%</small></td><td class="num">1.798<small>6,4%</small></td><td class="num">27<small>0,1%</small></td><td class="num">0<small>0,0%</small></td><td class="num">207<small>0,8%</small></td></tr><tr><th>Compensación basada en acciones (SBC)</th><td>USD M</td><td class="num">121<small>1,2%</small></td><td class="num">150<small>1,2%</small></td><td class="num">180<small>1,2%</small></td><td class="num">208<small>1,0%</small></td><td class="num">202<small>1,1%</small></td><td class="num">287<small>1,1%</small></td><td class="num">258<small>0,7%</small></td><td class="num">217<small>0,8%</small></td><td class="num">228<small>0,9%</small></td><td class="num">234<small>1,1%</small></td><td class="num">N/D</td></tr><tr><th>Acciones diluidas promedio</th><td>M</td><td class="num">763,8</td><td class="num">765,9</td><td class="num">763,3</td><td class="num">809,5</td><td class="num">918,7</td><td class="num">958,8</td><td class="num">1.002,0</td><td class="num">960,9</td><td class="num">967,1</td><td class="num">1.000,1</td><td class="num">1.012,8</td></tr></tbody>
+</table></div>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_10y_caja_fcf.png" alt="CFO, CAPEX y FCF OXY 10 años"/><figcaption>Figura 3. Flujo operativo (CFO), CAPEX y flujo de caja libre (FCF) en 10 FY + LTM (USD miles de millones). Fuente: SEC EDGAR y libro Fase 3.</figcaption></figure>
+  <div class="jmr-table-block"><h3>Ratios financieros completos (FY2016 – LTM 3T26)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Métricas en su unidad natural (%, ×, USD/acc.). ROIC con tasa marginal 25 % sobre capital invertido de cierre.</p>
+<table class="jmr-vertical">
+<thead><tr><th style="width:23%">Concepto</th><th style="width:6%">Unid.</th><th class="num">2016</th><th class="num">2017</th><th class="num">2018</th><th class="num">2019</th><th class="num">2020</th><th class="num">2021</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">LTM</th></tr></thead>
+<tbody><tr><th>ROIC (NOPAT / capital invertido)</th><td>%</td><td class="num">-4,0 %</td><td class="num">3,4 %</td><td class="num">14,9 %</td><td class="num">0,9 %</td><td class="num">-20,8 %</td><td class="num">7,5 %</td><td class="num">22,0 %</td><td class="num">10,7 %</td><td class="num">5,8 %</td><td class="num">5,5 %</td><td class="num">11,4 %</td></tr><tr><th>ROE (utilidad cont. / patrimonio)</th><td>%</td><td class="num">-4,7 %</td><td class="num">6,4 %</td><td class="num">19,4 %</td><td class="num">-1,5 %</td><td class="num">-72,9 %</td><td class="num">13,7 %</td><td class="num">44,2 %</td><td class="num">15,5 %</td><td class="num">8,4 %</td><td class="num">5,8 %</td><td class="num">12,1 %</td></tr><tr><th>ROA (utilidad cont. / activos)</th><td>%</td><td class="num">-2,3 %</td><td class="num">3,1 %</td><td class="num">9,4 %</td><td class="num">-0,5 %</td><td class="num">-16,9 %</td><td class="num">3,7 %</td><td class="num">18,3 %</td><td class="num">6,3 %</td><td class="num">3,4 %</td><td class="num">2,5 %</td><td class="num">6,7 %</td></tr><tr><th>Ventas / Capital invertido</th><td>×</td><td class="num">0,35×</td><td class="num">0,44×</td><td class="num">0,54×</td><td class="num">0,29×</td><td class="num">0,34×</td><td class="num">0,55×</td><td class="num">0,75×</td><td class="num">0,58×</td><td class="num">0,46×</td><td class="num">0,39×</td><td class="num">0,49×</td></tr><tr><th>CAPEX / Ingresos</th><td>%</td><td class="num">26,9 %</td><td class="num">28,8 %</td><td class="num">32,0 %</td><td class="num">31,2 %</td><td class="num">14,2 %</td><td class="num">11,1 %</td><td class="num">12,3 %</td><td class="num">22,2 %</td><td class="num">26,3 %</td><td class="num">29,8 %</td><td class="num">20,9 %</td></tr><tr><th>Deuda neta / EBITDA</th><td>×</td><td class="num">2,79×</td><td class="num">1,53×</td><td class="num">0,76×</td><td class="num">5,45×</td><td class="num">N/D</td><td class="num">2,15×</td><td class="num">0,96×</td><td class="num">1,46×</td><td class="num">2,17×</td><td class="num">1,75×</td><td class="num">0,54×</td></tr><tr><th>Cobertura de intereses (EBIT / Int.)</th><td>×</td><td class="num">-5,3×</td><td class="num">3,8×</td><td class="num">14,6×</td><td class="num">0,8×</td><td class="num">-10,3×</td><td class="num">2,9×</td><td class="num">13,9×</td><td class="num">7,4×</td><td class="num">3,8×</td><td class="num">3,8×</td><td class="num">9,1×</td></tr><tr><th>Conversión de caja (FCF / Util. cont.)</th><td>×</td><td class="num">N/D</td><td class="num">1,07×</td><td class="num">0,65×</td><td class="num">N/D</td><td class="num">N/D</td><td class="num">2,71×</td><td class="num">0,93×</td><td class="num">1,29×</td><td class="num">1,53×</td><td class="num">1,95×</td><td class="num">1,25×</td></tr><tr><th>Utilidad por acción cont. (diluida)</th><td>USD</td><td class="num">-1,31</td><td class="num">1,71</td><td class="num">5,41</td><td class="num">-0,63</td><td class="num">-14,73</td><td class="num">2,91</td><td class="num">13,28</td><td class="num">4,89</td><td class="num">2,99</td><td class="num">2,11</td><td class="num">5,24</td></tr></tbody>
+</table></div>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_10y_retornos_wacc.png" alt="ROIC, ROE y ROA vs WACC OXY 10 años"/><figcaption>Figura 4. Evolución de ROIC, ROE y ROA frente al WACC inicial (7,57 %) en 10 FY + LTM. En ciclos normales/bajos el ROIC oscila cerca del costo de capital.</figcaption></figure>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_10y_estructura.png" alt="Estructura de capital OXY 10 años"/><figcaption>Figura 5. Deuda total (incl. arrendamientos financieros), caja y deuda neta (FY2016 – LTM 3T26), ilustrando el ciclo Anadarko, CrownRock y la reducción post-OxyChem.</figcaption></figure>
+  <div class="jmr-table-block"><h3>Lupa contable y calidad de utilidades (estándar V2.1)</h3>
+<table><thead><tr><th>Indicador de lupa contable</th><th class="num">FY21</th><th class="num">FY22</th><th class="num">FY23</th><th class="num">FY24</th><th class="num">FY25</th><th class="num">LTM</th><th class="num">Prom. 5A</th></tr></thead>
+<tbody>
+<tr><td>Conversión operativa (CFO / Utilidad neta cont.)</td><td class="num">3,74×</td><td class="num">1,26×</td><td class="num">2,62×</td><td class="num">3,95×</td><td class="num">5,00×</td><td class="num">2,23×</td><td class="num">3,31×</td></tr>
+<tr><td>Devengos sobre activos ((NI − CFO) / Activos)</td><td class="num">-10,2 %</td><td class="num">-4,8 %</td><td class="num">-10,3 %</td><td class="num">-10,0 %</td><td class="num">-10,0 %</td><td class="num">-8,2 %</td><td class="num">-9,1 %</td></tr>
+<tr><td>Compensación en acciones (SBC / Ingresos)</td><td class="num">1,1 %</td><td class="num">0,7 %</td><td class="num">0,8 %</td><td class="num">0,9 %</td><td class="num">1,1 %</td><td class="num">N/D</td><td class="num">0,9 %</td></tr>
+<tr><td>Variación anual de acciones diluidas (%)</td><td class="num">+4,4 %</td><td class="num">+4,5 %</td><td class="num">-4,1 %</td><td class="num">+0,6 %</td><td class="num">+3,4 %</td><td class="num">+1,3 %</td><td class="num">+1,8 %</td></tr>
+</tbody></table>
+<p class="source" style="text-align:left">Nota: en LTM 3T26 los devengos negativos (−8,2 % de activos) confirman alta calidad de caja operativa frente a la utilidad contable continua, impulsados por el alto cargo no monetario de DD&amp;A (USD 7.043 M).</p></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> OXY combina una ejecución operativa sobresaliente en perforación con una realidad económica ineludible del sector E&amp;P: requiere invertir entre el 21 % y el 30 % de sus ventas en CAPEX cada año para sostener su producción, lo que acota el ROIC de ciclo medio al entorno del 8 %–10 %.</aside>
+</section>
+
+<section class="chapter" id="direccion">
+  <div class="kicker">Sección 04</div>
+  <h1>Equipo directivo y gestión del capital</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Relevo ejecutivo el 1 de junio de 2026: Richard Jackson (veterano operativo de OXY) asumió como CEO tras Vicki Hollub; Sunil Mathew continúa como CFO.</li>
+    <li>Berkshire Hathaway es el actor dominante de gobernanza: posee 264,9 M de acciones comunes (26,5 %), USD 8,49 B en preferentes al 8 % y 83,9 M de warrants a USD 59,59.</li>
+    <li>La asignación de capital 2026–2029 prioriza reducir deuda principal a USD 6 B, sostener dividendo creciente (USD 1,12/año) y preparar la redención de las preferentes en agosto de 2029.</li>
+  </ul></div>
+  <h3>Gobierno corporativo, relevo gerencial y el rol de Berkshire Hathaway</h3>
+  <p>La trayectoria de gestión de capital de Occidental Petroleum en la última década enseña una lección clara sobre el peligro de apalancarse en la parte alta del ciclo. La compra de Anadarko en 2019 (bajo Vicki Hollub) y de CrownRock en 2024 dotaron a OXY de una base de reservas de primer nivel (~4,6 B boe probadas), pero a costa de elevar las acciones diluidas de 763 M (2018) a 1.012,8 M (3T26) y de hipotecar USD 679 M/año en dividendos preferentes a Berkshire Hathaway.</p>
+  <p>El nombramiento de <strong>Richard Jackson</strong> como CEO efectivo el <strong>1 de junio de 2026</strong> marca un giro hacia la ejecución operativa y la cosecha de caja. Junto al CFO Sunil Mathew, la gerencia cumplió antes de plazo su meta de reducir la deuda principal a USD 10 B (USD 9,98 B al 30-sep-2026) y presentó en noviembre de 2026 un plan para expandir el flujo de caja sostenible en <strong>USD 4.000 millones anuales hacia 2030</strong> sin depender de nuevas compras.</p>
+  <div class="jmr-table-block"><h3>Plan de mejora de flujo de caja 2026–2030 y prioridades de capital</h3>
+  <table><thead><tr><th>Palanca estratégica (Presentación 3T26)</th><th class="num">Impacto meta (USD M/año)</th><th>Mecanismo operativo / financiero</th></tr></thead><tbody>
+    <tr><td>Ahorros corporativos y deuda (meta USD 6 B)</td><td class="num">1.700</td><td>Retiro de deuda reduce intereses en ~USD 740 M ya logrados (hacia ~USD 1.000 M menos vs. 2025) + eficiencia corporativa.</td></tr>
+    <tr><td>Menor capital de sostenimiento</td><td class="num">900</td><td>Bajar CAPEX de mantenimiento de USD 5,4 B (2025) a USD 4,5 B (2029) reduciendo declive base de ~25 % a 20 %.</td></tr>
+    <tr><td>Eficiencias operativas Oil &amp; Gas</td><td class="num">800</td><td>−12 % en costo de nuevos pozos EE. UU. y −10 % en LOE y transporte doméstico vs. 2025.</td></tr>
+    <tr><td>Menor CAPEX en OLCV (post-STRATOS)</td><td class="num">500</td><td>Caída del gasto de capital tras completar la fase intensiva de construcción de STRATOS.</td></tr>
+    <tr><td>Ahorros en Midstream</td><td class="num">100</td><td>Optimización de contratos de transporte y procesamiento.</td></tr>
+    <tr class="total"><td>Total objetivo de flujo de caja incremental</td><td class="num">4.000</td><td>Respalda dividendo (USD 0,28/trim.) y capacidad para redimir preferentes Berkshire desde ago-2029 (al 105 %).</td></tr>
+  </tbody></table></div>
+  <p>En política de retorno al accionista, OXY incrementó el dividendo común trimestral un 16,7 % hasta USD 0,28/acción (~USD 1.120 M/año), pero no ejecutó recompras en 9M26 (mantiene USD 1.220 M autorizados) debido a que las cláusulas de las preferentes y el objetivo de bajar la deuda a USD 6 B incentivan acumular liquidez hasta 2029.</p>
+  <aside class="reading"><strong>Nuestra lectura.</strong> La disciplina de balance demostrada entre 2024 y 2026 merece reconocimiento y mejora el perfil de riesgo de OXY. No obstante, hasta que se rediman las preferentes de Berkshire a partir de agosto de 2029, el accionista común permanece en segundo lugar en la cascada de retorno de capital.</aside>
+</section>
+
+<section class="chapter" id="competencia">
+  <div class="kicker">Sección 05</div>
+  <h1>Competitividad</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>OXY posee una ventaja de costos estrecha (narrow moat) basada en su escala Tier-1 en la Cuenca Pérmica (~10 % del crudo de la cuenca) y su liderazgo técnico en recuperación mejorada con CO₂ (EOR).</li>
+    <li>Carece de poder de fijación de precios sobre el crudo y el gas; su rentabilidad relativa depende de mantener costos de desarrollo y extracción en el primer cuartil de la curva global.</li>
+    <li>Frente a pares E&amp;P puros (EOG, FANG) e integrados (COP, CVX), OXY ofrece fuerte apalancamiento al WTI pero menor retorno histórico sobre capital y mayor carga de preferentes.</li>
+  </ul></div>
+  <h3>Posición competitiva en la curva de costos y comparables</h3>
+  <p>En la industria petrolera global, las ventajas competitivas duraderas no provienen de marca ni de costos de cambio, sino de la <strong>calidad geológica del inventario</strong> y la <strong>eficiencia de capital por barril</strong>. Tras integrar Anadarko y CrownRock, Occidental controla una de las mayores posiciones contiguas de la Cuenca Pérmica (tanto Delaware como Midland), logrando en 2026 un 45 % de completaciones simultáneas (vs. 10 % anteriormente) y una caída acumulada del 35 % en costos de pozo respecto a 2022–2023. Su liderazgo en inundación con CO₂ (EOR) añade una capa de diferenciación técnica que reduce la tasa de declive de sus campos maduros.</p>
+  <div class="jmr-table-block"><h3>Comparativa estratégica frente a pares estadounidenses (3T 2026)</h3>
+  <table><thead><tr><th>Compañía</th><th>Perfil operativo</th><th class="num">Crec. prod. 3T26</th><th>Ventaja principal</th><th>Desventaja relativa</th></tr></thead><tbody>
+    <tr class="total"><td>Occidental Petroleum (OXY)</td><td>E&amp;P Pérmico + Rockies + Intl + OLCV</td><td class="num">−2,6 % (Pérm. +1,5 %)</td><td>Escala Pérmico (10 % crudo), liderazgo EOR CO₂, deuda neta 0,54× EBITDA</td><td>Preferentes USD 8,5 B (8 %), sin refino/químicos, pasivos ambientales OxyChem</td></tr>
+    <tr><td>EOG Resources (EOG)</td><td>E&amp;P multi-cuenca EE. UU.</td><td class="num">+10,1 %</td><td>Balance casi libre de deuda neta, mayor ROIC consistente del sector</td><td>Menor exposición internacional y sin plataforma DAC/EOR</td></tr>
+    <tr><td>Diamondback Energy (FANG)</td><td>E&amp;P puro Midland Basin</td><td class="num">+9,7 %</td><td>Costos de perforación y estructura G&amp;A más bajos del Pérmico</td><td>Concentración geográfica 100 % en una sola cuenca</td></tr>
+    <tr><td>ConocoPhillips (COP)</td><td>E&amp;P global + LNG</td><td class="num">−0,7 % (L48)</td><td>Diversificación global, exposición a LNG y menor costo de deuda</td><td>Mayor complejidad geopolítica y regulatoria</td></tr>
+    <tr><td>Chevron (CVX)</td><td>Integrado global + Pérmico</td><td class="num">Integrado</td><td>Downstream y químicos amortiguan caídas del crudo; grado de inversión AA</td><td>Menor beta alcista en repuntes extremos del WTI</td></tr>
+  </tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> Los activos de OXY en el Pérmico son de primer nivel, pero el mercado E&amp;P estadounidense es ferozmente competitivo y eficiente. Por eso nuestro modelo asigna un ROIC terminal de apenas 9,5 % en Base (37 pb sobre el WACC terminal), evitando atribuir rentas monopólicas a un productor de commodities.</aside>
+</section>
+
+<section class="chapter" id="ciclos">
+  <div class="kicker">Sección 06</div>
+  <h1>Los tres ciclos: empresa, macroeconomía y mercado</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Ciclo de la empresa: transición desde expansión apalancada (M&amp;A 2019–2024) hacia madurez disciplinada de cosecha de caja y reducción de deuda hacia USD 6 B.</li>
+    <li>Ciclo macroeconómico: tasas largas exigentes (UST 10a en 4,90 % en dic-2026) combinadas con un pico geopolítico de crudo en 2T–3T26 (WTI USD 86–93/bbl) que empezó a corregirse en diciembre.</li>
+    <li>Ciclo de mercado: pese a caer desde USD 67,45 a USD 50,11 (−25,7 % desde máximo 52 sem.), la acción todavía exige márgenes cercanos a techo de ciclo para justificarse.</li>
+  </ul></div>
+  <p>El Modelo JMR analiza tres ciclos independientes antes de fijar escenarios: el ciclo de vida de la empresa (Damodaran), el ciclo macroeconómico/energético y el ciclo de sentimiento de mercado (Howard Marks).</p>
+  <h3>1. El ciclo de la empresa</h3>
+  <p>Occidental se encuentra en la etapa de <strong>madurez operativa y cosecha</strong>. Con 1.427 Mboe/d de producción y USD 24.974 M de ventas LTM, la compañía ya no persigue crecimiento agresivo de volumen (crecimiento Pérmico de +1,5 % YoY) sino optimización de costos, reducción de declive base y desapalancamiento hacia USD 6 B de deuda principal antes de 2029.</p>
+  <h3>2. El ciclo macroeconómico y de materias primas</h3>
+  <p>El desempeño de 2026 estuvo marcado por dos fuerzas opuestas: (a) <strong>prima geopolítica en el petróleo</strong> derivada de conflictos en Medio Oriente, que llevó el WTI de USD 64,93/bbl en 3T25 a USD 92,79/bbl en 2T26 y USD 85,79/bbl en 3T26 (con caídas bruscas en diciembre de 2026); y (b) <strong>tasas de interés largas elevadas</strong>, con el rendimiento del Tesoro de EE. UU. a 10 años en <strong>4,90 %</strong> (14-dic-2026, tras rozar 5,31 % en octubre), lo que encarece el costo de capital en toda la economía. En paralelo, el gas del Pérmico sufrió congestión severa en Waha (precios realizados negativos en 2T26 antes de normalizarse a USD 1,61/Mcf en 3T26).</p>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_ciclo_macro.png" alt="Ciclo macro WTI vs UST 10a"/><figcaption>Figura 6. Evolución del crudo WTI frente al rendimiento del Tesoro estadounidense a 10 años (2021 – dic-2026). Fuente: 10-Q 3T2026 OXY, FRED y Trading Economics.</figcaption></figure>
+  <h3>3. El ciclo de mercado y matriz de vigilancia</h3>
+  <p>En cinco años OXY acumula un alza de <strong>+78,7 %</strong> (de USD 28,04 a USD 50,11), pero con fuerte volatilidad: cayó −5,2 % en 2023, −17,3 % en 2024 y −16,8 % en 2025 antes de repuntar en 2026 hasta USD 67,45. El retroceso reciente a USD 50,11 en diciembre reduce el optimismo extremo pero aún deja a OXY cotizando a 131,2 % de su valor Base normalizado.</p>
+  <div class="jmr-table-block"><h3>Matriz de conexión de los tres ciclos con la valoración</h3>
+  <table><thead><tr><th>Ciclo</th><th>Diagnóstico actual (dic-2026)</th><th>Palanca afectada en el DCF</th><th>Señal a vigilar</th></tr></thead><tbody>
+    <tr><td>Empresa (E&amp;P maduro)</td><td>Balance saneado (USD 9,98 B principal); foco en eficiencia</td><td>Margen EBIT (23,0 % Base) y Sales/Capital (0,60–0,65×)</td><td>CAPEX de mantenimiento &lt; USD 5 B y estabilidad de producción</td></tr>
+    <tr><td>Macroeconómico / Crudo</td><td>WTI bajando desde pico USD 86–93; UST 10a en 4,90 %</td><td>Ingresos año 1 (−4,0 %) y WACC (7,57 % → 9,13 %)</td><td>WTI sostenido &lt; USD 65 o &gt; USD 85; UST 10a &gt; 5,25 %</td></tr>
+    <tr><td>Mercado (Marks)</td><td>Corrección parcial (−26 % desde máximo), aún sin capitulación</td><td>Brecha precio vs. valor Base (−23,8 %) y MOS 35 %</td><td>Cotización acercándose a banda USD 25–35 en caída del crudo</td></tr>
+  </tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> Los ciclos macro y energético juegan hoy en contra de pagar múltiplos exigentes: el WTI viene de un pico geopolítico propenso a revertir y la tasa libre de riesgo al 4,90 % castiga cualquier sobrepago.</aside>
+</section>
+
+<section class="chapter" id="riesgos">
+  <div class="kicker">Sección 07</div>
+  <h1>Riesgos</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Riesgo de mercado/commodity: sin OxyChem, cada caída de USD 10/bbl en el WTI impacta directamente el EBIT y el FCF operativo.</li>
+    <li>Riesgo legal y ambiental: OXY retuvo USD 1,84 B en pasivos de remediación ambiental (USD 1,66 B de sitios legados de OxyChem) con indemnidades garantizadas a Berkshire Hathaway.</li>
+    <li>Riesgo de estructura de capital y ejecución: USD 8,49 B en preferentes al 8 % hasta ago-2029, 83,9 M de warrants a USD 59,59 y USD 1,4 B invertidos en STRATOS sin fecha firme de inicio.</li>
+  </ul></div>
+  <div class="jmr-table-block"><h3>Mapa de riesgos materiales (probabilidad, impacto y mitigantes)</h3>
+  <table><thead><tr><th>Categoría de riesgo</th><th>Descripción específica (10-Q 3T26 / 10-K FY25)</th><th>Probabilidad</th><th>Impacto</th><th>Mitigante actual</th></tr></thead><tbody>
+    <tr><td><strong>Precio del crudo y gas</strong></td><td>Reversión del WTI hacia USD 55–65/bbl o nuevos episodios de precios negativos de gas en Waha.</td><td>Alta</td><td>Muy alto</td><td>LOE bajo (~USD 9,5/boe), flexibilidad de CAPEX y deuda neta baja (0,54× EBITDA).</td></tr>
+    <tr><td><strong>Pasivos ambientales OxyChem</strong></td><td>Environmental Resource Holdings retuvo litigios y sitios Superfund (USD 1,66 B provistos) con garantías a Berkshire.</td><td>Media</td><td>Alto</td><td>Provisiones contabilizadas (USD 1,84 B totales) y horizonte plurianual de desembolsos.</td></tr>
+    <tr><td><strong>Preferentes y warrants Berkshire</strong></td><td>Carga fija de USD 679 M/año (8 %) no redimible voluntariamente hasta ago-2029 (al 105 %); 83,9 M warrants a USD 59,59.</td><td>Cierta / Media</td><td>Medio-Alto</td><td>Generación de FCF de USD 4–7 B/año permite acumular caja para redención en 2029.</td></tr>
+    <tr><td><strong>Ejecución OLCV / STRATOS</strong></td><td>USD 1,4 B en obra en curso sin fecha confirmada de operación comercial; dependencia de créditos fiscales 45Q.</td><td>Media-Alta</td><td>Medio</td><td>Coinversión con BlackRock (USD 550 M) y reducción planificada de CAPEX OLCV.</td></tr>
+    <tr><td><strong>Geopolítico internacional</strong></td><td>19,3 % de ventas y 15,7 % de producción en Medio Oriente y Norte de África (Omán, EAU, Qatar, Argelia).</td><td>Media</td><td>Medio</td><td>80,7 % de los ingresos concentrados en EE. UU. (bajo riesgo jurisdiccional).</td></tr>
+  </tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> El riesgo de quiebra se disipó, pero el perfil de riesgo de OXY cambió de forma: hoy el peligro central no es la deuda bancaria sino la combinación de ciclicidad pura del petróleo, pasivos ambientales legados y subordinación frente a las preferentes.</aside>
+</section>
+
+<section class="chapter" id="destruccion">
+  <div class="kicker">Sección 08</div>
+  <h1>¿Qué podría destruir a Occidental Petroleum Corporation?</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Un ciclo bajista prolongado del crudo (WTI &lt; USD 50/bbl durante 3+ años) eliminaría el FCF común tras cubrir USD 4,5–5,0 B de CAPEX de sostenimiento, intereses y USD 679 M de dividendo preferente.</li>
+    <li>Un fallo judicial o escalamiento masivo en las contingencias ambientales retenidas de OxyChem (sitios Superfund / indemnidades a Berkshire) drenaría patrimonio sin retorno operativo.</li>
+    <li>Un retorno a adquisiciones apalancadas en techo de ciclo o el fracaso comercial de STRATOS como activo varado destruirían la credibilidad recuperada en 2026.</li>
+  </ul></div>
+  <p>En la metodología JMR V2, toda inversión debe pasar la prueba de estrés existencial. Con USD 3.884 M en caja, USD 4.200 M en líneas de crédito sin disponer (vencimiento junio 2028) y USD 9,98 B de principal de deuda, OXY no enfrenta riesgo de insolvencia inmediata. Sin embargo, existen cuatro escenarios concretos que podrían destruir valor patrimonial de forma permanente para el accionista común:</p>
+  <ol>
+    <li><strong>Recesión petrolera plurianual (WTI sostenido &lt; USD 50/bbl):</strong> Una guerra de cuotas de mercado de OPEP+ combinada con contracción global comprimiría el margen EBIT por debajo del 12 %. Como el shale exige perforación continua para evitar caídas rápidas de producción (~25 % anual), OXY tendría que elegir entre dejar caer su base de reservas o sacrificar el dividendo común y posponer indefinidamente la redención de las preferentes al 8 % en 2029.</li>
+    <li><strong>Desbordamiento de pasivos ambientales retenidos de OxyChem:</strong> Al estructurar la venta de OxyChem dejando los pasivos históricos en Environmental Resource Holdings con garantías de indemnidad hacia Berkshire Hathaway, OXY asumió una cola de riesgo asimétrica. Un incremento sustancial en exigencias de remediación de la EPA (p. ej., sitio Diamond Alkali) impactaría directamente el valor patrimonial.</li>
+    <li><strong>Indisciplina de M&amp;A tras el relevo gerencial:</strong> Repetir el patrón de 2019 (comprar reservas caras con deuda en un pico del petróleo) destruiría en un trimestre los beneficios de dos años de desapalancamiento.</li>
+    <li><strong>Transición energética acelerada y activos varados en OLCV:</strong> Si la demanda global de crudo alcanza un pico antes de lo previsto mientras STRATOS no logra operar de forma rentable sin subsidios, tanto el valor terminal de las reservas (4,6 B boe) como los USD 1,4 B invertidos en DAC sufrirían deterioros permanentes.</li>
+  </ol>
+  <aside class="reading"><strong>Nuestra lectura.</strong> OXY solo sufre destrucción permanente de capital si coincide un crudo deprimido de larga duración con la rigidez de sus obligaciones preferentes y ambientales. Esa asimetría refuerza la necesidad de exigir un margen de seguridad amplio (MOS 35 % = USD 24,83).</aside>
+</section>
+
+<section class="chapter" id="tesis_contraria">
+  <div class="kicker">Sección 09</div>
+  <h1>Los alcistas vs. los bajistas</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Los alcistas ven un productor Pérmico de clase mundial recién desapalancado, con plan de +USD 4 B de caja a 2030 y el respaldo accionario del 26,5 % de Berkshire Hathaway.</li>
+    <li>Los bajistas advierten que a USD 50,11 se paga un precio de techo cíclico por un negocio sin OxyChem, subordinado a USD 8,49 B en preferentes al 8 % y con pasivos ambientales retenidos.</li>
+    <li>La tensión entre ambas visiones se refleja en nuestra banda de valoración: USD 15,73 (Conservador) frente a USD 71,88 (Optimista).</li>
+  </ul></div>
+  <div class="jmr-table-block"><h3>Contraste estructurado de argumentos (evidencia vs. contraevidencia)</h3>
+  <table><thead><tr><th>Eje de análisis</th><th>Argumento alcista (Bulls)</th><th>Argumento bajista (Bears)</th></tr></thead><tbody>
+    <tr><td><strong>Reparación de balance</strong></td><td>Retiro de USD 15 B+ en 20 meses; deuda principal en USD 9,98 B rumbo a USD 6 B; ahorros de intereses permanentes (~USD 740 M/año).</td><td>El desapalancamiento se logró vendiendo un activo generador de caja (OxyChem) y persisten USD 8,49 B en preferentes al 8 % más USD 1,84 B ambientales.</td></tr>
+    <tr><td><strong>Precios del crudo</strong></td><td>Subinversión global en exploración y prima geopolítica sostendrán el WTI &gt; USD 80/bbl, generando FCF superior a USD 7 B/año.</td><td>El WTI de 2T–3T26 (USD 86–93/bbl) fue atípico; en FY2025 (WTI ~USD 65–70) el margen EBIT fue 19,1 % y el ROIC apenas 5,5 %.</td></tr>
+    <tr><td><strong>Productividad Pérmica</strong></td><td>Costos de pozo −28 % (2023–25) y −7 % en 2026; plan de bajar CAPEX de mantenimiento de USD 5,4 B a USD 4,5 B hacia 2029.</td><td>La intensidad de capital sigue siendo estructural (CAPEX &gt; 20 % ventas; S/C 0,49×) y el inventario Tier-1 se agota progresivamente.</td></tr>
+    <tr><td><strong>Efecto Berkshire y OLCV</strong></td><td>Berkshire posee el 26,5 % común como inversor de largo plazo y STRATOS ofrece opcionalidad de crecimiento bajo en carbono.</td><td>Berkshire cobra 8 % fijo, tiene 83,9 M de warrants a USD 59,59 y compró OxyChem; STRATOS suma USD 1,4 B sin fecha comercial firme.</td></tr>
+  </tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> Ambos lados tienen argumentos sólidos. Nuestra conclusión no es que OXY sea una mala compañía —su transformación operativa y financiera es real—, sino que el precio actual ya descuenta gran parte de la tesis alcista.</aside>
+</section>
+
+<section class="chapter" id="supuestos">
+  <div class="kicker">Sección 10</div>
+  <h1>Supuestos y escenarios</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>WACC inicial común de 7,57 % (Equity 70,4 % @ 8,27 %; Deuda 17,8 % @ 4,51 % neto; Preferentes 11,8 % @ 8,00 %), convergiendo a 9,13 % terminal (rf 4,90 % + 4,23 %).</li>
+    <li>Escenario Base normaliza el ciclo: ventas −4,0 % año 1 y +2,5 % CAGR años 2–5; margen EBIT converge de 26,0 % a 23,0 % en año 5; Sales/Capital 0,65×/0,60×; ROIC terminal 9,5 %.</li>
+    <li>Pruebas metodológicas verificadas: I+D = 0 (B16 = No), arrendamientos operativos inmateriales en EBIT (B17 = No), finance leases en deuda (USD 935 M) y preferentes Berkshire deducidas en el puente EV.</li>
+  </ul></div>
+  <p>Los supuestos de los tres escenarios (Conservador, Base y Optimista) fueron calibrados en el libro oficial de Fase 3 (<code>JMR Escenarios</code>) sobre el LTM verdadero de operaciones continuas al 30-sep-2026 (ventas USD 24.974 M; EBIT operativo ex-WES USD 7.732 M, margen 30,96 %), siguiendo estrictamente la guía Damodaran para compañías cíclicas de materias primas.</p>
+  <div class="jmr-table-block"><h3>Matriz de supuestos por escenario (<code>JMR Escenarios</code>)</h3>
+  <table><thead><tr><th>Supuesto (celda de entrada)</th><th class="num">Conservador</th><th class="num">Base</th><th class="num">Optimista</th><th>Justificación económica y contraevidencia</th></tr></thead><tbody>
+    <tr><td>Crecimiento ingresos · año 1 (<code>B26</code>)</td><td class="num">−12,0 %</td><td class="num">−4,0 %</td><td class="num">+2,0 %</td><td>Base refleja normalización parcial del WTI desde USD 86–93 hacia ~USD 75/bbl; Conservador vuelve a nivel FY25 (~USD 22 B).</td></tr>
+    <tr><td>Margen EBIT · año 1 (<code>B27</code>)</td><td class="num">20,0 %</td><td class="num">26,0 %</td><td class="num">30,0 %</td><td>Ajuste gradual desde el 31,0 % LTM al moderarse el crudo y normalizarse el margen de midstream.</td></tr>
+    <tr><td>Crecimiento CAGR · años 2–5 (<code>B28</code>)</td><td class="num">0,0 %</td><td class="num">+2,5 %</td><td class="num">+5,0 %</td><td>Productor maduro disciplinado: +1–2 % volumen Pérmico + inflación en Base; plano en Conservador; ciclo firme + OLCV en Optimista.</td></tr>
+    <tr><td>Margen EBIT objetivo (<code>B29</code>)</td><td class="num">17,5 %</td><td class="num">23,0 %</td><td class="num">28,5 %</td><td>Base en mitad de ciclo (entre FY2025 19,1 % y media Damodaran E&amp;P US 25,4 %); Optimista debajo del pico 2022 (39,2 %).</td></tr>
+    <tr><td>Año de convergencia margen (<code>B30</code>)</td><td class="num">4</td><td class="num">5</td><td class="num">5</td><td>Convergencia a lo largo de un ciclo energético completo (4–5 años).</td></tr>
+    <tr><td>Sales to Capital · 1–5 / 6–10 (<code>B31:B32</code>)</td><td class="num">0,55× / 0,50×</td><td class="num">0,65× / 0,60×</td><td class="num">0,80× / 0,75×</td><td>Coherente con intensidad de capital real de E&amp;P (OXY LTM 0,49×; industria Damodaran E&amp;P US 0,57×), reconociendo mejoras de pozo.</td></tr>
+    <tr><td>ROIC terminal (<code>B49</code>)</td><td class="num">8,0 %</td><td class="num">9,5 %</td><td class="num">11,5 %</td><td>Rentas perpetuas acotadas en commodities: Base +37 pb sobre WACCt (9,13 %) por ventaja de costos Tier-1 en el Pérmico.</td></tr>
+    <tr><td>Tasa libre riesgo / Imp. marginal</td><td class="num" colspan="3" style="text-align:center">4,90 % (= g terminal; UST 10a 14-dic-2026) · 25,0 % (EE. UU. fed.+est.)</td><td>Parámetros comunes a los tres escenarios; tasa efectiva LTM 25,27 %.</td></tr>
+  </tbody></table></div>
+  <div class="jmr-table-block"><h3>Desglose del Costo de Capital (<code>Cost of capital worksheet</code> — 100 % por fórmulas)</h3>
+  <table><thead><tr><th>Componente</th><th class="num">Valor mercado (USD M)</th><th class="num">Peso (%)</th><th class="num">Costo (%)</th><th>Sustento verificado</th></tr></thead><tbody>
+    <tr><td>Patrimonio común (Equity)</td><td class="num">50.751</td><td class="num">70,4 %</td><td class="num">8,27 %</td><td>rf 4,90 % + βL 0,688 × ERP regional 4,90 % (βU E&amp;P US 0,579; 80,7 % NA / 17,4 % ME / 1,9 % Áfr.)</td></tr>
+    <tr><td>Deuda financiera (incl. finance leases)</td><td class="num">12.851</td><td class="num">17,8 %</td><td class="num">4,51 %</td><td>Pre-tax 6,01 % (rf 4,90 % + spread Baa2/BBB 1,11 %) × (1 − 25 %); madurez 10 años</td></tr>
+    <tr><td>Acciones preferentes Berkshire (8 %)</td><td class="num">8.490</td><td class="num">11,8 %</td><td class="num">8,00 %</td><td>84.897 acc. Serie A × USD 100.000 nominal; dividendo USD 679 M/año (no deducible)</td></tr>
+    <tr class="total"><td>Capital total / WACC inicial</td><td class="num">72.093</td><td class="num">100,0 %</td><td class="num">7,57 %</td><td>Converge en años 6–10 al WACC terminal de 9,13 % (rf 4,90 % + 4,23 %)</td></tr>
+  </tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> Ningún supuesto es extremo ni arbitrario: el escenario Base asume que OXY conserva sus mejoras de eficiencia en el Pérmico pero opera bajo un precio del petróleo normalizado de ciclo medio y asume el costo real del capital preferente.</aside>
+</section>
+
+<section class="chapter" id="valoracion">
+  <div class="kicker">Sección 11</div>
+  <h1>Valoración</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Valor intrínseco Base de USD 38,20 por acción (patrimonio común USD 38.689,9 M ÷ 1.012,80 M acciones), con precio objetivo con MOS 35 % de USD 24,83.</li>
+    <li>El 57,6 % del valor operativo proviene del valor terminal (USD 30.694 M de USD 53.260 M), por debajo del umbral de alerta del 75 %.</li>
+    <li>La prueba de recálculo vivo (+100 pb en margen objetivo Base: 23 % → 24 %) elevó el valor en +USD 2,32 hasta USD 40,52 con paridad exacta entre <code>Valuation output</code> y <code>JMR Inicio</code>.</li>
+  </ul></div>
+  <div class="scenarios">
+    <div class="scenario"><div class="label">Conservador</div><strong>USD 15,73</strong><p><b>−68,6 %</b> vs. cierre. Ciclo bajo de crudo (margen 17,5 %, crecimiento 0 % años 2–5, ROICt 8,0 %).</p></div>
+    <div class="scenario"><div class="label">Base (Referencia)</div><strong>USD 38,20</strong><p><b>−23,8 %</b> vs. cierre · <b>MOS 35 %: USD 24,83</b>. Mitad de ciclo (margen 23,0 %, +2,5 % CAGR, ROICt 9,5 %).</p></div>
+    <div class="scenario"><div class="label">Optimista</div><strong>USD 71,88</strong><p><b>+43,4 %</b> vs. cierre. Crudo &gt; USD 82/bbl, margen 28,5 %, +5,0 % CAGR y tracción OLCV.</p></div>
+  </div>
+  <figure><img src="https://raw.githubusercontent.com/JuanMaRobledo/Modelo-JMR-datos/main/jmr-v2/imagenes/OXY/oxy_escenarios_valoracion.png" alt="Escenarios de valoración OXY"/><figcaption>Figura 7. Escenarios intrínsecos de valoración (Conservador, MOS 35 %, Base y Optimista) comparados con el cierre del 11-dic-2026 (USD 50,11).</figcaption></figure>
+  <div class="jmr-table-block"><h3>Proyección explícita del escenario Base (10 años + año terminal)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Motor congelado Simple Ginsu (hoja <code>Valuation output</code> del libro Fase 3). Cifras en USD millones; tasas en %.</p>
+<table class="jmr-vertical">
+<thead><tr><th style="width:20%">Concepto</th><th style="width:6%">Unid.</th><th class="num">Base</th><th class="num">Año 1</th><th class="num">Año 2</th><th class="num">Año 3</th><th class="num">Año 4</th><th class="num">Año 5</th><th class="num">Año 6</th><th class="num">Año 7</th><th class="num">Año 8</th><th class="num">Año 9</th><th class="num">Año 10</th><th class="num">Term.</th></tr></thead>
+<tbody>
+<tr><th>Crecimiento ingresos</th><td>%</td><td class="num">—</td><td class="num">-4,0%</td><td class="num">2,5%</td><td class="num">2,5%</td><td class="num">2,5%</td><td class="num">2,5%</td><td class="num">3,0%</td><td class="num">3,5%</td><td class="num">3,9%</td><td class="num">4,4%</td><td class="num">4,9%</td><td class="num">4,9%</td></tr>
+<tr class="total"><th>Ingresos proyectados</th><td>USD M</td><td class="num">24.974</td><td class="num">23.975</td><td class="num">24.574</td><td class="num">25.189</td><td class="num">25.818</td><td class="num">26.464</td><td class="num">27.253</td><td class="num">28.196</td><td class="num">29.306</td><td class="num">30.602</td><td class="num">32.101</td><td class="num">33.674</td></tr>
+<tr><th>Margen EBIT</th><td>%</td><td class="num">31,0%</td><td class="num">26,0%</td><td class="num">24,8%</td><td class="num">24,2%</td><td class="num">23,6%</td><td class="num">23,0%</td><td class="num">23,0%</td><td class="num">23,0%</td><td class="num">23,0%</td><td class="num">23,0%</td><td class="num">23,0%</td><td class="num">23,0%</td></tr>
+<tr><th>EBIT operativo</th><td>USD M</td><td class="num">7.732</td><td class="num">6.234</td><td class="num">6.094</td><td class="num">6.096</td><td class="num">6.093</td><td class="num">6.087</td><td class="num">6.268</td><td class="num">6.485</td><td class="num">6.740</td><td class="num">7.038</td><td class="num">7.383</td><td class="num">7.745</td></tr>
+<tr><th>Tasa impositiva</th><td>%</td><td class="num">25,3%</td><td class="num">25,3%</td><td class="num">25,3%</td><td class="num">25,3%</td><td class="num">25,3%</td><td class="num">25,3%</td><td class="num">25,2%</td><td class="num">25,2%</td><td class="num">25,1%</td><td class="num">25,1%</td><td class="num">25,0%</td><td class="num">25,0%</td></tr>
+<tr><th>EBIT(1 − t)</th><td>USD M</td><td class="num">5.778</td><td class="num">4.658</td><td class="num">4.554</td><td class="num">4.555</td><td class="num">4.553</td><td class="num">4.548</td><td class="num">4.687</td><td class="num">4.853</td><td class="num">5.048</td><td class="num">5.275</td><td class="num">5.537</td><td class="num">5.809</td></tr>
+<tr><th>− Reinversión neta</th><td>USD M</td><td class="num">—</td><td class="num">922</td><td class="num">945</td><td class="num">969</td><td class="num">993</td><td class="num">1.213</td><td class="num">1.572</td><td class="num">1.852</td><td class="num">2.159</td><td class="num">2.499</td><td class="num">2.622</td><td class="num">2.996</td></tr>
+<tr class="total"><th>FCFF libre firma</th><td>USD M</td><td class="num">—</td><td class="num">3.736</td><td class="num">3.609</td><td class="num">3.586</td><td class="num">3.560</td><td class="num">3.335</td><td class="num">3.116</td><td class="num">3.002</td><td class="num">2.889</td><td class="num">2.776</td><td class="num">2.916</td><td class="num">2.813</td></tr>
+<tr><th>WACC</th><td>%</td><td class="num">—</td><td class="num">7,6%</td><td class="num">7,6%</td><td class="num">7,6%</td><td class="num">7,6%</td><td class="num">7,6%</td><td class="num">7,9%</td><td class="num">8,2%</td><td class="num">8,5%</td><td class="num">8,8%</td><td class="num">9,1%</td><td class="num">9,1%</td></tr>
+<tr><th>VP del FCFF</th><td>USD M</td><td class="num">—</td><td class="num">3.473</td><td class="num">3.119</td><td class="num">2.881</td><td class="num">2.659</td><td class="num">2.315</td><td class="num">2.005</td><td class="num">1.785</td><td class="num">1.584</td><td class="num">1.398</td><td class="num">1.346</td><td class="num">—</td></tr>
+</tbody></table></div>
+  <div class="jmr-table-block"><h3>Puente del Valor Operativo (EV) al Patrimonio Común (Escenario Base)</h3>
+  <table><thead><tr><th>Concepto del puente (<code>Valuation output</code>)</th><th class="num">USD millones</th><th class="num">USD / acción</th><th>Fuente y criterio de cero doble conteo</th></tr></thead><tbody>
+    <tr><td>Valor presente de flujos años 1–10</td><td class="num">22.565,6</td><td class="num">22,28</td><td>42,4 % del valor operativo</td></tr>
+    <tr><td>Valor presente del valor terminal (FCFFt USD 2.812,7 M)</td><td class="num">30.694,0</td><td class="num">30,31</td><td>57,6 % del valor operativo (WACCt 9,13 %, g 4,90 %)</td></tr>
+    <tr class="total"><td>Valor de los activos operativos (EV)</td><td class="num">53.259,6</td><td class="num">52,59</td><td>Probabilidad de fracaso = 0 % (emisor IG Baa3/BBB)</td></tr>
+    <tr><td>(−) Deuda financiera y arrendamientos financieros</td><td class="num">−11.830,0</td><td class="num">−11,68</td><td>10-Q 3T26 Nota de Deuda Tabla 34 (USD 10.895 M + USD 935 M)</td></tr>
+    <tr><td>(−) Intereses minoritarios y Preferentes Berkshire (8 %)</td><td class="num">−9.128,7</td><td class="num">−9,01</td><td>NCI USD 639,0 M + Preferentes Serie A USD 8.489,7 M nominal</td></tr>
+    <tr><td>(+) Caja y equivalentes</td><td class="num">+3.884,0</td><td class="num">+3,83</td><td>Balance al 30-sep-2026</td></tr>
+    <tr><td>(+) Activos no operativos (WES / NET Power / JVs)</td><td class="num">+2.505,0</td><td class="num">+2,47</td><td>Valor en libros al 30-sep-2026 (coherente con EBIT ex-WES)</td></tr>
+    <tr class="total"><td>Valor del patrimonio común (1.012,80 M acc. diluidas)</td><td class="num">38.689,9</td><td class="num">38,20</td><td>Precio cierre USD 50,11 = 131,2 % del valor Base</td></tr>
+  </tbody></table></div>
+  <div class="jmr-table-block"><h3>Sensibilidad 1: WACC terminal × crecimiento perpetuo (g)</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Centro = escenario Base (WACCt 9,1 % × g 4,9 % = USD 38,20). Columnas con g > rf muestran N/D por restricción Damodaran.</p>
+<table><thead><tr><th>WACCt \ g</th><th class="num">3,9 %</th><th class="num">4,4 %</th><th class="num">4,9 %</th><th class="num">N/D</th><th class="num">N/D</th></tr></thead><tbody><tr><td><strong>7,1 %</strong></td><td class="num">USD 58,20</td><td class="num">USD 62,56</td><td class="num">USD 68,86</td><td class="num">N/D</td><td class="num">N/D</td></tr><tr><td><strong>8,1 %</strong></td><td class="num">USD 45,44</td><td class="num">USD 46,90</td><td class="num">USD 48,79</td><td class="num">N/D</td><td class="num">N/D</td></tr><tr><td><strong>9,1 %</strong></td><td class="num">USD 37,54</td><td class="num">USD 37,84</td><td class="num" style="background:#d9e8f1;font-weight:bold">USD 38,20</td><td class="num">N/D</td><td class="num">N/D</td></tr><tr><td><strong>10,1 %</strong></td><td class="num">USD 32,18</td><td class="num">USD 31,94</td><td class="num">USD 31,65</td><td class="num">N/D</td><td class="num">N/D</td></tr><tr><td><strong>11,1 %</strong></td><td class="num">USD 28,29</td><td class="num">USD 27,78</td><td class="num">USD 27,19</td><td class="num">N/D</td><td class="num">N/D</td></tr></tbody></table></div>
+  <div class="jmr-table-block"><h3>Sensibilidad 2: Crecimiento años 2–5 × margen EBIT objetivo</h3>
+<p class="source" style="text-align:left;margin:0 0 4pt">Centro = escenario Base (+2,5 % × 23,0 % = USD 38,20). Rango: USD 28,37 a USD 52,31 por acción.</p>
+<table><thead><tr><th>CAGR 2–5 \ Margen obj.</th><th class="num">19,0 %</th><th class="num">21,0 %</th><th class="num">23,0 %</th><th class="num">25,0 %</th><th class="num">27,0 %</th></tr></thead><tbody><tr><td><strong>-1,5 %</strong></td><td class="num">USD 28,37</td><td class="num">USD 32,12</td><td class="num">USD 35,88</td><td class="num">USD 39,63</td><td class="num">USD 43,38</td></tr><tr><td><strong>0,5 %</strong></td><td class="num">USD 28,65</td><td class="num">USD 32,82</td><td class="num">USD 36,99</td><td class="num">USD 41,16</td><td class="num">USD 45,33</td></tr><tr><td><strong>2,5 %</strong></td><td class="num">USD 28,94</td><td class="num">USD 33,57</td><td class="num" style="background:#d9e8f1;font-weight:bold">USD 38,20</td><td class="num">USD 42,83</td><td class="num">USD 47,46</td></tr><tr><td><strong>4,5 %</strong></td><td class="num">USD 29,25</td><td class="num">USD 34,38</td><td class="num">USD 39,52</td><td class="num">USD 44,65</td><td class="num">USD 49,78</td></tr><tr><td><strong>6,5 %</strong></td><td class="num">USD 29,57</td><td class="num">USD 35,26</td><td class="num">USD 40,94</td><td class="num">USD 46,63</td><td class="num">USD 52,31</td></tr></tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> Las dos matrices 5×5 confirman una asimetría desfavorable a USD 50,11: incluso elevando el margen EBIT objetivo a 27,0 % con crecimiento de +4,5 % anual, el valor apenas alcanza USD 49,78. El mercado exige un escenario prácticamente optimista para justificar el precio actual.</aside>
+</section>
+
+<section class="chapter" id="conclusiones">
+  <div class="kicker">Sección 12</div>
+  <h1>Conclusiones y plan de seguimiento</h1>
+  <div class="essential"><div class="label">Lo esencial</div><ul>
+    <li>Veredicto preliminar (en revisión): OXY es hoy un productor mucho más sano tras vender OxyChem, pero sobrevalorado en un 31,2 % frente a nuestro Base (USD 38,20) y muy lejos del precio con MOS 35 % (USD 24,83).</li>
+    <li>Estrategia recomendada para lista de seguimiento: mantener en observación sin precipitar compras; esperar una corrección cíclica del crudo que acerque la acción a la banda USD 25–35.</li>
+    <li>Próximos hitos de revisión: Form 10-K FY2026 (feb-2027), avance hacia USD 6 B de deuda principal, arranque comercial de STRATOS y evolución de spreads Waha.</li>
+  </ul></div>
+  <p>Occidental Petroleum ejecutó con eficacia la desinversión de OxyChem y resolvió el problema de endeudamiento que la persiguió desde 2019. Sin embargo, el análisis fundamental distingue con rigor entre la calidad de una reestructuración y el atractivo del precio de compra. A <strong>USD 50,11</strong>, el mercado descuenta la permanencia de un entorno petrolero favorable y deja nulo margen de seguridad frente a la ciclicidad histórica del WTI, los pasivos ambientales retenidos y la carga de USD 679 M/año de las acciones preferentes de Berkshire Hathaway.</p>
+  <div class="jmr-table-block"><h3>Plan de seguimiento y gatillos de actualización</h3>
+  <table><thead><tr><th>Variable crítica</th><th>Referencia 3T26</th><th>Gatillo de revisión al alza</th><th>Gatillo de alerta / revisión a la baja</th></tr></thead><tbody>
+    <tr><td>Deuda principal nominal</td><td>USD 9,98 B</td><td>Avance sostenido hacia USD 6,0 B antes de 2028</td><td>Nuevo apalancamiento por M&amp;A o caída severa de caja</td></tr>
+    <tr><td>Margen EBIT (ex-WES) vs. WTI</td><td>31,0 % (WTI ~USD 86)</td><td>Margen &gt; 25 % incluso con WTI en USD 70–75/bbl</td><td>Margen &lt; 18 % o inflación estructural de LOE</td></tr>
+    <tr><td>CAPEX de sostenimiento</td><td>USD 5,2–6,0 B/año</td><td>Reducción verificable hacia USD 4,5 B sin caer producción</td><td>CAPEX &gt; USD 6,5 B con volúmenes estancados</td></tr>
+    <tr><td>STRATOS (OLCV) y pasivos OxyChem</td><td>USD 1,4 B obra / USD 1,84 B pasivos</td><td>Arranque comercial rentable y pasivos estables</td><td>Retrasos/deterioro en STRATOS o litigios adversos</td></tr>
+  </tbody></table></div>
+  <aside class="reading"><strong>Nuestra lectura.</strong> La disciplina de capital que OXY recuperó en su balance debe aplicarse también al precio de entrada del inversionista: OXY es un activo interesante para vigilar, pero no ofrece margen de seguridad a USD 50,11.</aside>
+</section>
+
+<section class="chapter" id="fuentes">
+  <div class="kicker">Anexo</div>
+  <h1>Fuentes, limitaciones y glosario</h1>
+  <h3>1. Fuentes primarias y trazabilidad documental</h3>
+  <ul>
+    <li><strong>SEC EDGAR (CIK 0000797468):</strong> Form 10-K FY2025 (radicado 18-feb-2026), Form 10-Q 3T2026 cerrado el 30-sep-2026 (radicado 10-nov-2026), Forms 8-K sobre cierre de OxyChem (2-ene-2026) y ofertas de recompra de bonos (feb/mar-2026).</li>
+    <li><strong>Libro oficial de valoración Fase 3:</strong> <code>OXY · FASE 3 VALORACIÓN DAMODARAN · CANDIDATO NO APROBADO</code> (Google Sheets, ID <code>1XgM02ulMAuE5VJ3BjiKWdvhxF2iz6rKuL75Q2PhWmeg</code>, 35 pestañas, fórmulas congeladas intactas, paridad 100 % y recálculo vivo verificado con prueba +100 pb).</li>
+    <li><strong>Datos de mercado y macro:</strong> Cierre NYSE 11-dic-2026 (USD 50,11) verificado en <code>oxy.com</code> (Historical Stock Lookup) y Yahoo Finance; serie semanal 5 años (dic-2021 a dic-2026); rendimiento UST 10a al 14-dic-2026 (4,90 %, FRED / Trading Economics); calificaciones Moody's (Baa3), Fitch (BBB), S&amp;P (BB+).</li>
+    <li><strong>Logo corporativo verificable:</strong> Wikimedia Commons, <code>File:OXY_LOGO.svg</code> (OxyCommunications, CC BY-SA 4.0).</li>
+  </ul>
+  <h3>2. Conciliaciones clave Fase 2 → Fase 3 y salvedades</h3>
+  <ul>
+    <li><strong>Ingresos LTM continuas (USD 24.974 M):</strong> Corrige la cifra de Fase 1 (USD 21.614 M), que restaba 9M25 con OxyChem; conciliado con 10-K FY25 (USD 21.593 M) + 9M26 (USD 19.862 M) − 9M25 continuas (USD 16.481 M).</li>
+    <li><strong>Deuda y arrendamientos (USD 11.830 M):</strong> Corrige el doble conteo de USD 1.722 M en Fase 1; conciliado exacto con Nota de Deuda Tabla 34 (deuda neta libro USD 10.895 M + finance leases USD 935 M; operating leases USD 787 M en EBIT).</li>
+    <li><strong>Warrants de Berkshire Hathaway (83,9 M @ USD 59,59):</strong> Fuera del dinero al cierre de USD 50,11 (<code>B37 = No</code>), pero representan dilución potencial en escenarios alcistas sobre USD 59,59.</li>
+    <li><strong>Participación en WES (USD 2.505 M):</strong> Se utiliza valor en libros auditado (30-sep-2026) neto de impuestos diferidos por baja base fiscal; el valor de mercado bruto podría superar el valor contable.</li>
+    <li><strong>Dato FY2016 COGS:</strong> Sin etiqueta XBRL comparable en 2016 (reportado como N/D sin inventar cifras); los controles de balance, UAI, utilidad neta y períodos consecutivos en <code>JMR Estados</code> se encuentran en <code>OK</code>.</li>
+  </ul>
+  <h3>3. Glosario esencial</h3>
+  <p><strong>EBIT operativo (ex-WES):</strong> Utilidad antes de impuestos de operaciones continuas más intereses netos menos resultado por método de participación en afiliadas. <strong>FCFF:</strong> Flujo de caja libre para la firma = EBIT(1 − t) − Reinversión neta. <strong>MOS (Margen de Seguridad):</strong> Descuento del 35 % aplicado exclusivamente sobre el valor Base. <strong>LOE:</strong> <em>Lease Operating Expense</em> (costo directo de producción en campo). <strong>EOR / DAC:</strong> Recuperación mejorada con CO₂ / Captura directa de aire. <strong>WACC:</strong> Costo promedio ponderado de capital (equity común, deuda y preferentes).</p>
+</section>
+</body></html>
