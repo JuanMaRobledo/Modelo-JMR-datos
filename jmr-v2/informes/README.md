@@ -45,7 +45,7 @@ Los precios son los de cada revisión. La fecha de edición no actualiza la coti
 
 ## Notas de lectura
 
-- **FIS.** Para la decisión prevalece el DCF R2-F5, parcialmente aprobado. El análisis histórico y el modelo del catálogo corresponden a R1. El anexo identifica los cambios y los múltiplos aprobados.
+- **FIS.** Para la decisión prevalece el DCF R2-F5, parcialmente aprobado. El catálogo reproduce R2-F5. El análisis R1 queda como antecedente. El anexo identifica los cambios y los múltiplos aprobados.
 - **DUOL.** La comparación utiliza los tres valores de la ficha R4. La referencia del libro en el expediente difiere de la ficha.
 - **ADBE, EPAM, NVDA, UBER y VEEV.** Se conserva la precisión publicada del informe cuando difiere por centavos del cálculo o de la referencia del libro.
 - **Extensión.** ADBE, AMZN, INTU, MELI y NVDA superan 45 páginas para conservar los cuadros, gráficos y anexos de la revisión original.
