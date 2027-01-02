@@ -7,3 +7,5 @@ Publicar cambios de este archivo en `main` actualiza la biblioteca que lee la nu
 Los borradores editoriales e imágenes se guardan en `borradores/` e `imagenes/`. Un borrador no modifica la valoración ni entra automáticamente en la biblioteca. Para publicarlo, incorporarlo a `analisis/TICKER.json` de la carpeta de trabajo y volver a exportar. La visibilidad nunca equivale a auditoría ni aprobación personal.
 
 La biblioteca inicial conserva EPAM y ORCL. No se eliminan los archivos antiguos hasta comprobar la nueva app en producción. El repositorio es público: no incluir documentos privados ni credenciales.
+
+Las revisiones anteriores de cada empresa están en `historial/TICKER/REVISION.json`, fuera de `biblioteca.json`: las apps no las leen.
